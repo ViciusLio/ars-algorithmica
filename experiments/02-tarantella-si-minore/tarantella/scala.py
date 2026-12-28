@@ -3,7 +3,7 @@
 Lo zufolo/flauto "diatonico" in La suona solo le note di La maggiore. Si minore (dorico)
 e La maggiore usano le stesse sette note: cambia solo la nota-casa. Quindi ogni altezza
 è un intero `n` (numero di gradi di La maggiore sopra il La4, `n = 0`) più una eventuale
-alterazione cromatica (`alt`, usata solo per il La♯ delle cadenze).
+alterazione cromatica (`alt`, oggi sempre 0: il pezzo non esce dalla scala dello strumento).
 
     n:   -7 -6 -5 -4 -3 -2 -1 | 0  1  2  3  4  5  6 | 7  8  9 10 11 12
          La3 Si3 Do#4 Re4 Mi4 Fa#4 Sol#4 | La4 Si4 Do#5 Re5 Mi5 Fa#5 Sol#5 | La5 Si5 Do#6 Re6 Mi6 Fa#6

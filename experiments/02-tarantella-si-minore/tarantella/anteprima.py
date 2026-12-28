@@ -22,7 +22,7 @@ DESCRIZIONI = {
     'A': 'Il tema in Si minore: la cellula, poi la discesa che chiude in tonica. Il Flauto 1 canta da solo.',
     'A bis': 'Ripresa: nella seconda frase entra il Flauto 2 una terza sopra.',
     'B': 'Più acuto e più mosso: la cellula sale su Mi maggiore (IV) e si inverte.',
-    'B bis': 'Ripresa con i due flauti in terze; rullo di tamburello sulla dominante Fa# maggiore.',
+    'B bis': 'Ripresa con i due flauti in terze; rullo di tamburello sulla dominante Fa# minore.',
     'C': 'Cambio di colore: La maggiore (VII, come il Do maggiore dello zufolo in Do). Stessa cellula.',
     'C bis': 'Ripresa del maggiore, due flauti in terze.',
     "A'": 'Ritorno in Si minore, due flauti in terze, chiude in tonica.',

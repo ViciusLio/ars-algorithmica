@@ -7,7 +7,8 @@ Correzioni fatte in corso d'opera (il piano originale si contraddiceva o era tro
 - §2: estensione dei flauti **Re4-Fa♯6** (non Re6): la terza sopra il Do♯6 del Flauto 1 è Mi6. Tessitura invariata.
 - §7, regola 4: il controllo vale per tamburello e mano sinistra presi uno per uno (una prima versione, che accettava l'unione degli strumenti, lasciava passare un tamburello mancante).
 - §7, regola 10: l'ultimo accordo contiene solo note di Si minore (Si, Re, Fa♯); il Si è al basso e al Flauto 1. Il Flauto 2, una terza sopra, finisce sul Re.
-- Dopo il primo ascolto (dissonanze segnalate): la terza sopra il Fa♯ era La naturale contro il La♯ dell'accordo di Fa♯ maggiore, e la terza sopra il Mi era un Sol♯ contro il La del basso. Il Flauto 2 ora sceglie la terza solo se non urta l'accordo (La♯ sul Fa♯, altrimenti la quarta); basso e accordo della fisarmonica sono colpi brevi (una croma); il Mandolino 2 tace dove la melodia sta a un semitono. Aggiunta la regola **11**: nessuna seconda minore o settima maggiore tra parti diverse che suonano insieme.
+- Dopo il primo ascolto (dissonanze segnalate): la terza sopra il Fa♯ era La naturale contro il La♯ dell'accordo, e la terza sopra il Mi era un Sol♯ contro il La del basso. Il Flauto 2 ora sceglie la terza solo se non urta l'accordo, altrimenti la quarta; basso e accordo della fisarmonica sono colpi brevi (una croma); il Mandolino 2 tace dove la melodia sta a un semitono. Aggiunta la regola **11**: nessuna seconda minore o settima maggiore tra parti diverse che suonano insieme.
+- Dopo il secondo ascolto: (a) **basso sempre discendente**: radice sul 1 e la nota di accordo sotto (una quarta sotto) sul 4, in ogni battuta (regola **12**); (b) **niente La♯ e niente Fa♯ maggiore**: la dominante è il **Fa♯ minore diatonico** (Fa♯-La-Do♯), il pezzo non esce mai dalle sette note dello strumento; la sensibile del §1 è abolita (regola 2 più stretta); (c) **pausa tra le frasi**: ogni frase di 4 battute chiude con una nota lunga o con una nota seguita da una pausa (regola **13**); la discesa b ora va da Fa♯5 a Si4 a cavallo delle battute 7-8.
 - Aggiunta la regola **6b**: almeno il 75% dei tempi forti del Flauto 1 cade su note dell'accordo.
 
 Notazione: come nell'esperimento 01 (altezze scientifiche, `q.` semiminima puntata, `e` croma, `|` stanghetta).
@@ -30,7 +31,7 @@ Scelta: C in **La maggiore (VII, non il relativo Re maggiore)**. Perché: è l'a
 
 Conseguenze da rispettare:
 - Il sesto grado di Si minore è **Sol♯** (dorico), non Sol♮. Il Sol♮ è vietato.
-- La sensibile **La♯** compare solo nelle cadenze finali (dominante Fa♯ maggiore con Fa♯-La♯-Do♯); nel resto il settimo grado è La♮.
+- Il La♯ non compare mai (corretto dopo il secondo ascolto): la dominante è il Fa♯ minore (Fa♯-La-Do♯).
 - Il passaggio A/B → C è un cambio di colore (Si min → La magg), non una modulazione preparata: nella tarantella arriva di scatto, sulla battuta forte.
 
 ## 2. Metro, tempo, organico
@@ -62,18 +63,18 @@ Estensioni (suono reale):
 | **A'** | 8 | Si minore | ritorno, chiusura in tonica |
 | Coda | 2 | Si min | accelerando ritmico, accordo finale |
 
-Totale: **2 + 16 + 16 + 16 + 8 + 2 = 60 battute**. Frasi di 4+4: antecedente sospeso (mezza cadenza sulla dominante Fa♯), conseguente conclusivo.
+Totale: **2 + 16 + 16 + 16 + 8 + 2 = 60 battute**. Frasi di 4+4: antecedente sospeso (nota lunga sul Re e respiro; la dominante Fa♯ minore prepara la chiusura), conseguente conclusivo.
 
 ## 4. Giro armonico (una battuta = un accordo, salvo indicazione)
 
 ```
-A   | Bm  | Bm  | A   | Bm  |  | Bm  | A   | F#  | Bm  |
-B   | E   | A   | Bm  | Bm  |  | E   | A   | F#  | F#  |   (mezza cadenza, spinge a C)
+A   | Bm  | Bm  | A   | Bm  |  | Bm  | A   | F#m | Bm  |
+B   | E   | A   | Bm  | Bm  |  | E   | A   | F#m | F#m |   (mezza cadenza, spinge a C)
 C   | A   | A   | D   | A   |  | A   | E   | A   | A   |   (maggiore, I-IV-V)
 A'  come A, ultima battuta Bm (chiude)
 ```
 
-Note: Bm-A-Bm è il "va e vieni" tipico; Mi maggiore (IV dorico) e il Fa♯ maggiore danno slancio a B; in C il Mi maggiore (V di La) contiene Sol♯ e chiude la frase.
+Note: Bm-A-Bm è il "va e vieni" tipico; Mi maggiore (IV dorico) e il Fa♯ minore (v) danno slancio a B; in C il Mi maggiore (V di La) contiene Sol♯ e chiude la frase.
 
 ## 5. Materiale tematico comune a tutta la suite
 
@@ -99,7 +100,7 @@ Regole per il Flauto 2 (terza sopra):
 ## 7. Regole che il verificatore deve controllare (sulla partitura esportata)
 
 1. Nessuna nota fuori dall'estensione dello strumento.
-2. Armatura e alterazioni: in A, B, A' solo Si minore dorico (+ La♯ in cadenza), in C solo La maggiore; mai Sol♮.
+2. Armatura e alterazioni: in A, B, A' solo Si minore dorico in C solo La maggiore; mai Sol♮, mai La♯.
 3. Ogni battuta ha esattamente 6 crome di durata (6/8) in ogni parte.
 4. Accenti: nelle parti ritmiche il primo e il quarto ottavo sono presenti in ogni battuta.
 5. Il Flauto 2 forma solo intervalli di terza o decima sopra il Flauto 1 nei punti di raddoppio (nessuna quinta o ottava parallela con il Flauto 1 dove entrambi si muovono).

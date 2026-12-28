@@ -3,17 +3,19 @@ RAPPORTO DI VERIFICA: Tarantella siciliana in Si minore
 [OK ] Strumenti: 7 parti lette
 [OK ] Lunghezza: 60 battute attese in ogni parte
 [OK ] 1 Estensioni: tutte le note nell'estensione
-[OK ] 2 Scala e alterazioni: solo La maggiore + La# su Fa#
+[OK ] 2 Scala e alterazioni: solo le sette note di La maggiore (niente La#, niente Sol naturale)
 [OK ] 3 Battute da 6 crome: tutte da 3 quarti (6/8)
 [OK ] 4 Accenti sul 1 e sul 4: tamburello e basso attaccano sul 1 e sul 4 in ogni battuta
-[OK ] 5 Flauto 2 in terza sopra: 190 attacchi in comune, di cui 30 in quarta (dove la terza urterebbe); il resto terze/decime, nessuna 5ª/8ª parallela
+[OK ] 5 Flauto 2 in terza sopra: 175 attacchi in comune, di cui 28 in quarta (dove la terza urterebbe); il resto terze/decime, nessuna 5ª/8ª parallela
 [OK ] 6 Radice al basso sul 1: radice corretta in ogni battuta
-[OK ] 6b Tempi forti sull'accordo: 110/114 = 96% (estranee: b.19 cr.4, b.23 cr.1, b.27 cr.4, b.31 cr.1...)
+[OK ] 6b Tempi forti sull'accordo: 100/107 = 93% (estranee: b.10 cr.1, b.18 cr.1, b.19 cr.4, b.23 cr.1, b.27 cr.4, b.31 cr.1...)
 [OK ] 7 Chiusure delle frasi: le battute 4 e 8 chiudono su note dell'accordo; A, A' su Si, C su La
 [OK ] 8 Materiale tematico: a / c (cellula): 11, a-inv: 2, b (discesa): 3
-[OK ] 9 Respiro del Flauto 1: battute con pausa: [1, 2, 6, 14, 22, 26, 30, 34, 42, 50, 54]...; finestre senza pausa: []
+[OK ] 9 Respiro del Flauto 1: battute con pausa: [1, 2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42]...; finestre senza pausa: []
 [OK ] 10 Chiusura su Si minore: classi finali [2, 6, 11]; basso 47, Fl1 71
 [OK ] 11 Nessuno scontro di semitono: nessuna seconda minore o settima maggiore tra parti diverse
+[OK ] 12 Basso sempre discendente: in ogni battuta il basso scende (radice, poi la nota sotto)
+[OK ] 13 Pausa tra le frasi: ogni frase chiude con nota lunga o nota seguita da pausa
 [OK ] MIDI: 7 tracce, durata 180.0 quarti
 
-15/15 controlli superati.
+17/17 controlli superati.

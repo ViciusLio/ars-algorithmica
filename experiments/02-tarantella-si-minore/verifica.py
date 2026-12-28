@@ -19,14 +19,14 @@ XML = Path(os.environ.get('TARANTELLA_XML', CARTELLA / 'tarantella_si_minore.mus
 MID = CARTELLA / 'tarantella_si_minore.mid'
 
 # ---- Dal piano (§3 e §4): sezioni e giro armonico, una battuta = un accordo ----
-GIRO_A = ['Bm', 'Bm', 'A', 'Bm', 'Bm', 'A', 'F#', 'Bm']
-GIRO_B = ['E', 'A', 'Bm', 'Bm', 'E', 'A', 'F#', 'F#']
+GIRO_A = ['Bm', 'Bm', 'A', 'Bm', 'Bm', 'A', 'F#m', 'Bm']
+GIRO_B = ['E', 'A', 'Bm', 'Bm', 'E', 'A', 'F#m', 'F#m']
 GIRO_C = ['A', 'A', 'D', 'A', 'A', 'E', 'A', 'A']
 SEZIONI = ([('Intro', 'min', ['Bm', 'Bm'])] + [('A', 'min', GIRO_A)] * 2 + [('B', 'min', GIRO_B)] * 2
            + [('C', 'mag', GIRO_C)] * 2 + [("A'", 'min', GIRO_A), ('Coda', 'min', ['Bm', 'Bm'])])
-ACCORDO_PC = {'Bm': {11, 2, 6}, 'A': {9, 1, 4}, 'F#': {6, 10, 1}, 'E': {4, 8, 11}, 'D': {2, 6, 9}}
-RADICE_PC = {'Bm': 11, 'A': 9, 'F#': 6, 'E': 4, 'D': 2}
-SCALA_PC = {9, 11, 1, 2, 4, 6, 8}  # La maggiore = Si dorico: La Si Do# Re Mi Fa# Sol#
+ACCORDO_PC = {'Bm': {11, 2, 6}, 'A': {9, 1, 4}, 'F#m': {6, 9, 1}, 'E': {4, 8, 11}, 'D': {2, 6, 9}}
+RADICE_PC = {'Bm': 11, 'A': 9, 'F#m': 6, 'E': 4, 'D': 2}
+SCALA_PC = {9, 11, 1, 2, 4, 6, 8}  # La maggiore = Si dorico: La Si Do# Re Mi Fa# Sol# (e nient'altro)
 # estensioni (midi), dal piano §2, con il culmine fino a Fa#6 per i flauti (PIANO.md corretto)
 ESTENSIONE = {'Fl1': (62, 90), 'Fl2': (62, 90), 'Mand1': (55, 88), 'Mand2': (55, 88),
               'Acc_md': (43, 84), 'Acc_ms': (43, 84)}
@@ -86,19 +86,15 @@ def main() -> int:
                     fuori.append(f"{k} b.{b} midi {x}")
     controllo('1 Estensioni', not fuori, '; '.join(fuori[:5]) or 'tutte le note nell\'estensione')
 
-    # 2. alterazioni: solo scala di La maggiore; La# solo su accordo di Fa# maggiore; Sol naturale vietato
+    # 2. alterazioni: solo le sette note della scala di La maggiore; nessun La#, nessun Sol naturale
     errori = []
     for k in ESTENSIONE:
         for b, pos, d, midi, _ in ev[k]:
             for x in midi:
                 pc = x % 12
-                if pc == 10 and accordi[b - 1] != 'F#':
-                    errori.append(f"{k} b.{b} La# fuori dall'accordo di Fa#")
-                elif pc not in SCALA_PC and pc != 10:
-                    errori.append(f"{k} b.{b} pc {pc} fuori scala (Sol naturale?)")
-                if pc == 7:
-                    errori.append(f"{k} b.{b} Sol naturale")
-    controllo('2 Scala e alterazioni', not errori, '; '.join(errori[:5]) or 'solo La maggiore + La# su Fa#')
+                if pc not in SCALA_PC:
+                    errori.append(f"{k} b.{b} pc {pc} fuori scala ({'La#' if pc == 10 else 'Sol naturale' if pc == 7 else 'altra nota'})")
+    controllo('2 Scala e alterazioni', not errori, '; '.join(errori[:5]) or 'solo le sette note di La maggiore (niente La#, niente Sol naturale)')
 
     # 3. durata di battuta (6/8): ogni battuta di ogni parte sommata a 6 crome
     storte = []
@@ -239,6 +235,30 @@ def main() -> int:
     scontri = sorted(set(scontri))
     controllo('11 Nessuno scontro di semitono', not scontri,
               '; '.join(f"b.{b} {x}/{y}" for b, x, y in scontri[:6]) or 'nessuna seconda minore o settima maggiore tra parti diverse')
+
+    # 12. basso sempre discendente: in ogni battuta con basso la seconda nota è più bassa della prima
+    risalite = []
+    for b in range(2, n_battute):
+        note = [x[0] for bb, pos, d, x, _ in ev['Acc_ms'] if bb == b and x]
+        if len(note) != 2 or not note[1] < note[0]:
+            risalite.append(f"b.{b} {note}")
+    controllo('12 Basso sempre discendente', not risalite, '; '.join(risalite[:5]) or 'in ogni battuta il basso scende (radice, poi la nota sotto)')
+
+    # 13. pause tra le frasi: alla fine di ogni frase di 4 battute (4 e 8 di A, B, C, A') il Flauto 1
+    #     chiude con una nota lunga (almeno 3 crome) oppure con una nota di almeno 2 crome seguita da una pausa
+    senza_respiro = []
+    for i, (nome, modo, giro) in enumerate(SEZIONI):
+        if nome in ('Intro', 'Coda'):
+            continue
+        prima = sum(len(x[2]) for x in SEZIONI[:i]) + 1
+        for k in (4, 8):
+            b = prima + k - 1
+            note = [(pos, d) for bb, pos, d, x, _ in ev['Fl1'] if bb == b and x]
+            pos, d = note[-1]
+            seguita_da_pausa = pos + d < 6
+            if not (d >= 3 or (d >= 2 and seguita_da_pausa)):
+                senza_respiro.append(f"{nome} b.{b}")
+    controllo('13 Pausa tra le frasi', not senza_respiro, '; '.join(senza_respiro[:5]) or 'ogni frase chiude con nota lunga o nota seguita da pausa')
 
     # MIDI presente e non vuoto (a controllo di esportazione)
     mid = m21.converter.parse(str(MID))

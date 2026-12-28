@@ -8,7 +8,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from . import materiali as mat
-from .scala import LETTERE, Altezza, midi
+from .scala import Altezza, midi
 
 BATTUTA = 12
 STRUMENTI = ['Fl1', 'Fl2', 'Mand1', 'Mand2', 'Acc_md', 'Acc_ms', 'Tamb']
@@ -63,14 +63,11 @@ def _classi_accordo(accordo: str) -> list[int]:
 
 def _terza_per(accordo: str):
     """Flauto 2: la terza diatonica sopra la melodia, ma mai a un semitono da una nota dell'accordo.
-    Ordine di preferenza: terza; La naturale -> La# (sull'accordo di Fa# maggiore); quarta."""
+    Ordine di preferenza: terza; altrimenti quarta."""
     classi = _classi_accordo(accordo)
 
     def scegli(a: Altezza) -> Altezza:
-        candidati = [(a[0] + 2, 0)]
-        if LETTERE[(a[0] + 2) % 7] == ('A', 0):
-            candidati.append((a[0] + 2, 1))
-        candidati.append((a[0] + 3, 0))
+        candidati = [(a[0] + 2, 0), (a[0] + 3, 0)]
         for c in candidati:
             if not any(_scontro(midi(c), k) for k in classi):
                 return c
@@ -128,10 +125,11 @@ def _doppie(accordo: str, vel: int) -> list[Ev]:
 
 
 def _basso(accordo: str, vel: int) -> list[Ev]:
-    """Mano sinistra staccata: radice sul 1 e quinta sul 4 (una croma ciascuna), 'bum-ciaf'.
+    """Mano sinistra staccata, sempre discendente: radice sul 1 e la nota di accordo sotto sul 4
+    (una croma ciascuna), 'bum-ciaf'.
     Le note brevi non restano sotto i passaggi della melodia."""
-    radice, quinta = mat.ACCORDI[accordo]['basso']
-    return [Ev((radice,), 2, vel), pausa(4), Ev((quinta,), 2, vel), pausa(4)]
+    radice, sotto = mat.ACCORDI[accordo]['basso']
+    return [Ev((radice,), 2, vel), pausa(4), Ev((sotto,), 2, vel), pausa(4)]
 
 
 def _destra(accordo: str, vel: int) -> list[Ev]:
@@ -227,7 +225,7 @@ def componi() -> tuple[dict[str, list[list[Ev]]], list[Sezione]]:
     parti['Mand1'].append([Ev(((1, 0),), 2, v - 8) for _ in range(6)])
     parti['Mand2'].append([Ev(tuple(mat.ACCORDI['Bm']['doppie']), BATTUTA, v - 14, corona=True)])
     parti['Acc_md'].append([Ev(tuple(mat.ACCORDI['Bm']['destra']), BATTUTA, v - 12, corona=True)])
-    parti['Acc_ms'].append([Ev((mat.ACCORDI['Bm']['basso'][0],), BATTUTA, v - 6, corona=True)])
+    parti['Acc_ms'].append([Ev(((-13, 0),), BATTUTA, v - 6, corona=True)])  # Si2, il Si piu' grave
     parti['Tamb'].append(_tamburello('H', v))
     battuta += 2
 
