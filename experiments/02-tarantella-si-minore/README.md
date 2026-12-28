@@ -54,8 +54,16 @@ python verifica.py    # rilegge il MusicXML, controlla le regole, scrive rapport
 - `verifica.py`: indipendente dal generatore (riscrive il giro armonico dal piano).
 
 Il verificatore è stato provato su partiture sbagliate apposta (Sol naturale, nota fuori
-estensione, Flauto 2 non in terza, basso sbagliato, La♯ nel maggiore, tamburello mancante):
-le sei mutazioni sono tutte intercettate.
+estensione, Flauto 2 non in terza, basso sbagliato, La♯ nel maggiore, tamburello mancante, La naturale sull'accordo di Fa♯, Sol♯ sul La):
+le otto mutazioni sono tutte intercettate.
+
+L'anteprima HTML permette di scegliere gli strumenti da ascoltare: un interruttore per ciascuno,
+un tasto "solo" e "Tutti". Il MIDI completo viene filtrato per traccia nel browser.
+
+Accompagnamento: basso e accordo della fisarmonica sono colpi brevi (una croma) e il Mandolino 2
+tace dove la melodia sta a un semitono; il Flauto 2 evita le terze che urterebbero l'accordo
+(sul Fa♯ maggiore sale al La♯, altrimenti sale di una quarta). Il verificatore controlla che non
+restino seconde minori o settime maggiori tra parti diverse (regola 11).
 
 I mandolini sono scritti con le note lunghe ripetute a crome (il tremolo per esteso);
 nel MIDI il mandolino usa il timbro "chitarra a corde d'acciaio" perché il General MIDI non ha il mandolino.

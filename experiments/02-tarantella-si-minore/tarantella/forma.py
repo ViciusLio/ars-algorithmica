@@ -8,7 +8,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from . import materiali as mat
-from .scala import Altezza, terza_sopra
+from .scala import LETTERE, Altezza, midi
 
 BATTUTA = 12
 STRUMENTI = ['Fl1', 'Fl2', 'Mand1', 'Mand2', 'Acc_md', 'Acc_ms', 'Tamb']
@@ -49,6 +49,55 @@ def _verifica(battute: list[list[Ev]], nome: str) -> None:
             raise ValueError(f"{nome}: battuta {i} non vale 12 semicrome")
 
 
+# ---------- Scontri: seconde minori e settime maggiori tra note che suonano insieme ----------
+
+def _scontro(x: int, y: int) -> bool:
+    return abs(x - y) % 12 in (1, 11)
+
+
+def _classi_accordo(accordo: str) -> list[int]:
+    """Classi di altezza (midi % 12) delle note dell'accordo, basso compreso."""
+    a = mat.ACCORDI[accordo]
+    return [midi(x) % 12 for x in list(a['destra']) + list(a['basso'])]
+
+
+def _terza_per(accordo: str):
+    """Flauto 2: la terza diatonica sopra la melodia, ma mai a un semitono da una nota dell'accordo.
+    Ordine di preferenza: terza; La naturale -> La# (sull'accordo di Fa# maggiore); quarta."""
+    classi = _classi_accordo(accordo)
+
+    def scegli(a: Altezza) -> Altezza:
+        candidati = [(a[0] + 2, 0)]
+        if LETTERE[(a[0] + 2) % 7] == ('A', 0):
+            candidati.append((a[0] + 2, 1))
+        candidati.append((a[0] + 3, 0))
+        for c in candidati:
+            if not any(_scontro(midi(c), k) for k in classi):
+                return c
+        return candidati[-1]
+    return scegli
+
+
+def _senza_scontri(doppie: list[Ev], melodie: list[list[Ev]]) -> list[Ev]:
+    """Mandolino 2: toglie l'accordo di una croma se la melodia, in quel momento, sta a un semitono."""
+    sonanti = {}  # semicroma -> midi sonanti
+    for voce in melodie:
+        t = 0
+        for ev in voce:
+            for t2 in range(t, t + ev.durata):
+                sonanti.setdefault(t2, []).extend(midi(a) for a in ev.altezze)
+            t += ev.durata
+    out, t = [], 0
+    for ev in doppie:
+        if ev.altezze and any(_scontro(midi(a), m) for t2 in range(t, t + ev.durata)
+                              for a in ev.altezze for m in sonanti.get(t2, [])):
+            out.append(pausa(ev.durata))
+        else:
+            out.append(ev)
+        t += ev.durata
+    return out
+
+
 # ---------- Costruttori delle singole battute ----------
 
 def _melodia(testo: str, vel: int, trasforma=None) -> list[Ev]:
@@ -79,14 +128,15 @@ def _doppie(accordo: str, vel: int) -> list[Ev]:
 
 
 def _basso(accordo: str, vel: int) -> list[Ev]:
-    """Mano sinistra: radice sul 1 e quinta sul 4 ('bum-ciaf' in 6/8)."""
+    """Mano sinistra staccata: radice sul 1 e quinta sul 4 (una croma ciascuna), 'bum-ciaf'.
+    Le note brevi non restano sotto i passaggi della melodia."""
     radice, quinta = mat.ACCORDI[accordo]['basso']
-    return [Ev((radice,), 6, vel), Ev((quinta,), 6, vel)]
+    return [Ev((radice,), 2, vel), pausa(4), Ev((quinta,), 2, vel), pausa(4)]
 
 
 def _destra(accordo: str, vel: int) -> list[Ev]:
-    """Mano destra: l'accordo sul secondo battito (crome 4-6)."""
-    return [pausa(6), Ev(tuple(mat.ACCORDI[accordo]['destra']), 6, vel)]
+    """Mano destra: un colpo d'accordo di una croma sul 4."""
+    return [pausa(6), Ev(tuple(mat.ACCORDI[accordo]['destra']), 2, vel), pausa(4)]
 
 
 def _tamburello(tipo: str, vel: int) -> list[Ev]:
@@ -137,13 +187,14 @@ def componi() -> tuple[dict[str, list[list[Ev]]], list[Sezione]]:
                  melodia: str | None, con_fl2: bool, mand1_testo: str | None = None) -> None:
         v = VEL[dinamica]
         fl1 = _melodia(melodia, v) if melodia else [pausa(BATTUTA)]
-        fl2 = _melodia(melodia, v - 8, terza_sopra) if (melodia and con_fl2) else [pausa(BATTUTA)]
+        fl2 = _melodia(melodia, v - 8, _terza_per(accordo)) if (melodia and con_fl2) else [pausa(BATTUTA)]
         testo_m1 = mand1_testo or melodia
         m1 = _tremolo(testo_m1, v - 8) if testo_m1 else [pausa(BATTUTA)]
         parti['Fl1'].append(fl1)
         parti['Fl2'].append(fl2)
         parti['Mand1'].append(m1)
-        parti['Mand2'].append(_doppie(accordo, v - 14) if nome != 'Intro' or k == 2 else [pausa(BATTUTA)])
+        parti['Mand2'].append(_senza_scontri(_doppie(accordo, v - 14), [fl1, fl2, m1])
+                              if nome != 'Intro' or k == 2 else [pausa(BATTUTA)])
         parti['Acc_md'].append(_destra(accordo, v - 12) if nome != 'Intro' or k == 2 else [pausa(BATTUTA)])
         parti['Acc_ms'].append(_basso(accordo, v - 6) if nome != 'Intro' or k == 2 else [pausa(BATTUTA)])
         parti['Tamb'].append(_tamburello(_tamb_tipo(nome, k, n), v))

@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 
 from .forma import Sezione
+from .partitura import STRUMENTI
 
 TITOLO_PAGINA = 'Tarantella siciliana in Si minore · ars-algo'
 SECONDI_PER_BATTUTA = 2 * 60 / 126  # 6/8 a ♩. = 126: due battiti a battuta
@@ -63,6 +64,19 @@ _MODELLO = """<!doctype html>
   midi-player::part(control-panel) { background: var(--accento-chiaro); border-radius: 10px; }
   midi-player::part(play-button) { color: var(--accento); }
   midi-player::part(seek-bar) { accent-color: var(--accento); }
+  .strumenti { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; align-items: center; }
+  .strumenti .titolo { font-size: 13px; color: var(--tenue); margin-right: 4px; }
+  .strumento { display: inline-flex; align-items: center; border: 1px solid var(--linea); border-radius: 999px;
+               background: var(--foglio); font-size: 14px; overflow: hidden; }
+  .strumento label { display: flex; align-items: center; gap: 6px; padding: 5px 4px 5px 12px; cursor: pointer; }
+  .strumento button { border: 0; border-left: 1px solid var(--linea); background: transparent; color: var(--tenue);
+                      font: 500 12px Inter, sans-serif; padding: 6px 10px; cursor: pointer; }
+  .strumento button:hover { background: var(--accento-chiaro); color: var(--accento); }
+  .strumento.spento { opacity: .5; }
+  .strumento input { accent-color: var(--accento); }
+  .tutti { border: 1px solid var(--accento); background: transparent; color: var(--accento); border-radius: 999px;
+           font: 500 13px Inter, sans-serif; padding: 5px 12px; cursor: pointer; }
+  .tutti:hover { background: var(--accento); color: #fff; }
   .stato { font-size: 14px; color: var(--tenue); margin-top: 10px; min-height: 1.5em; }
   .stato strong { color: var(--inchiostro); }
   .scarica { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
@@ -107,6 +121,9 @@ _MODELLO = """<!doctype html>
     <h2 id="ascolto">Ascolto</h2>
     <div class="riquadro">
       <midi-player id="lettore" src="data:audio/midi;base64,__MIDI__" sound-font></midi-player>
+      <div class="strumenti" id="strumenti" role="group" aria-label="Strumenti da ascoltare">
+        <span class="titolo">Strumenti</span>
+      </div>
       <div class="stato" id="stato">Premi play: i campioni degli strumenti si caricano al primo ascolto.</div>
       <div class="scarica">
         <a href="__NOME__.musicxml" download>Partitura MusicXML (per MuseScore)</a>
@@ -141,6 +158,8 @@ _MODELLO = """<!doctype html>
 const SEZIONI = __SEZIONI__;
 const SECONDI_PER_BATTUTA = __SPB__;
 const PARTITURA = __XML__;
+const MIDI_B64 = "__MIDI__";
+const STRUMENTI = __STRUMENTI__;   // nell'ordine delle tracce MIDI 1..7
 
 const lettore = document.getElementById('lettore');
 const stato = document.getElementById('stato');
@@ -186,6 +205,66 @@ function evidenzia(battuta) {
   if (i >= 0) stato.innerHTML = `Battuta <strong>${battuta}</strong> di ${totale} · <strong>${SEZIONI[i].nome}</strong> (${SEZIONI[i].tonalita})`;
 }
 
+// ---- Scelta degli strumenti: il MIDI completo viene filtrato per traccia e riassegnato al lettore ----
+const contenitore = document.getElementById('strumenti');
+const attivi = new Set(STRUMENTI.map((_, i) => i));
+let sequenzaPiena = null;
+let tracce = [];  // valori distinti di note.instrument, nell'ordine delle tracce
+
+function sequenza() {
+  if (!sequenzaPiena) {
+    const bytes = Uint8Array.from(atob(MIDI_B64), c => c.charCodeAt(0));
+    sequenzaPiena = core.midiToSequenceProto(bytes);
+    tracce = [...new Set(sequenzaPiena.notes.map(n => n.instrument))].sort((a, b) => a - b);
+  }
+  return sequenzaPiena;
+}
+
+async function applica() {
+  const piena = sequenza();
+  const t = lettore.currentTime, suonava = lettore.playing;
+  const consentiti = new Set([...attivi].map(i => tracce[i]));
+  // assegnare una nuova sequenza ferma il lettore e ricarica i campioni: si riparte dall'evento 'load'
+  const pronto = new Promise(ok => lettore.addEventListener('load', ok, { once: true }));
+  lettore.noteSequence = Object.assign({}, piena, { notes: piena.notes.filter(n => consentiti.has(n.instrument)) });
+  aggiornaChip();
+  await Promise.race([pronto, new Promise(ok => setTimeout(ok, 20000))]);
+  if (t > 0) lettore.currentTime = t;      // la nuova sequenza riparte da 0: si torna al punto di prima
+  if (suonava) lettore.start();
+}
+
+const chip = [];
+function aggiornaChip() {
+  chip.forEach((c, i) => {
+    c.el.classList.toggle('spento', !attivi.has(i));
+    c.casella.checked = attivi.has(i);
+  });
+}
+
+STRUMENTI.forEach((nome, i) => {
+  const el = document.createElement('span');
+  el.className = 'strumento';
+  const label = document.createElement('label');
+  const casella = document.createElement('input');
+  casella.type = 'checkbox'; casella.checked = true;
+  casella.addEventListener('change', () => {
+    if (casella.checked) attivi.add(i);
+    else if (attivi.size > 1) attivi.delete(i);   // almeno uno strumento deve restare acceso
+    applica();
+  });
+  label.append(casella, nome);
+  const solo = document.createElement('button');
+  solo.type = 'button'; solo.textContent = 'solo'; solo.title = `Ascolta solo: ${nome}`;
+  solo.addEventListener('click', () => { attivi.clear(); attivi.add(i); applica(); });
+  el.append(label, solo);
+  contenitore.appendChild(el);
+  chip.push({ el, casella });
+});
+const tutti = document.createElement('button');
+tutti.type = 'button'; tutti.className = 'tutti'; tutti.textContent = 'Tutti';
+tutti.addEventListener('click', () => { STRUMENTI.forEach((_, i) => attivi.add(i)); applica(); });
+contenitore.appendChild(tutti);
+
 lettore.addEventListener('note', () => evidenzia(Math.min(totale, Math.floor(lettore.currentTime / SECONDI_PER_BATTUTA) + 1)));
 lettore.addEventListener('stop', () => { [...linea.children, ...legenda.children].forEach(el => el.classList.remove('attiva')); });
 
@@ -218,6 +297,7 @@ def scrivi_anteprima(cartella: Path, nome: str, sezioni: list[Sezione], file_htm
               .replace('__REPO__', REPO)
               .replace('__SPB__', str(SECONDI_PER_BATTUTA))
               .replace('__SEZIONI__', js(dati_sezioni))
+              .replace('__STRUMENTI__', js([v[0] for v in STRUMENTI.values()]))
               .replace('__MIDI__', midi)
               .replace('__XML__', js(xml)))
     percorso = cartella / file_html

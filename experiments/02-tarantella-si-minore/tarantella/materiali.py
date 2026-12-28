@@ -35,7 +35,7 @@ MELODIA_A = [
     "-2:1 1:1 2:1 3:1 5:2",      # 5 Bm  cellula a ampliata
     "4:1 5:1 4:1 2:1 0:2",       # 6 A
     "5:1 2:1 5:1 7#:1 5:1 2:1",  # 7 F#  (La# di passaggio: dominante)
-    "5:1 4:1 3:1 2:1 1:1 r:1",   # 8 Bm  b: discesa Fa#5-Si4, chiude in tonica
+    "5:1 4:1 3:2 2:1 1:1",        # 8 Bm  b: discesa Fa#5-Si4 (il Re tenuto sul 4), chiude in tonica
 ]
 MELODIA_B = [
     "4:1 7:1 8:1 9:3",           # 1 E   cellula a trasportata (Mi5-La5-Si5-Do#6)

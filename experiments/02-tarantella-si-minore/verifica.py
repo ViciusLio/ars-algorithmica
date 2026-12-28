@@ -124,10 +124,17 @@ def main() -> int:
         return {(b, pos): midi for b, pos, d, midi, _ in ev[k]}
     f1, f2 = per_attacco('Fl1'), per_attacco('Fl2')
     comuni = sorted(set(f1) & set(f2))
-    cattivi = []
+    cattivi, quarte = [], 0
     for kk in comuni:
         i = (f2[kk][0] - f1[kk][0])
-        if i not in (3, 4, 15, 16):
+        if i == 5:
+            # quarta al posto della terza: ammessa solo se almeno una terza possibile urterebbe l'accordo
+            quarte += 1
+            accordo_b = ACCORDO_PC[accordi[kk[0] - 1]]
+            terze = [(f1[kk][0] + d) % 12 for d in (3, 4)]
+            if not any(t in SCALA_PC | {10} and any(abs(t - c) % 12 in (1, 11) for c in accordo_b) for t in terze):
+                cattivi.append(f"b.{kk[0]} quarta senza motivo")
+        elif i not in (3, 4, 15, 16):
             cattivi.append(f"b.{kk[0]} pos {kk[1]} intervallo {i}")
         if f2[kk][0] <= f1[kk][0]:
             cattivi.append(f"b.{kk[0]} Fl2 non sopra")
@@ -138,7 +145,8 @@ def main() -> int:
             parallele.append(f"b.{b2[0]}")
     soli = [kk for kk in f2 if kk not in f1]
     controllo('5 Flauto 2 in terza sopra', not cattivi and not parallele and not soli,
-              f"{len(comuni)} attacchi in comune; " + ('; '.join(cattivi[:3] + parallele[:3]) or 'tutti terze/decime, nessuna 5ª/8ª parallela'))
+              f"{len(comuni)} attacchi in comune, di cui {quarte} in quarta (dove la terza urterebbe); "
+              + ('; '.join(cattivi[:3] + parallele[:3]) or 'il resto terze/decime, nessuna 5ª/8ª parallela'))
 
     # 6. basso della fisarmonica: la radice dell'accordo del giro sul primo battito
     errati = []
@@ -214,6 +222,23 @@ def main() -> int:
     pcs = {x % 12 for k in ultimo for lista in ultimo[k] for x in lista}
     ok10 = (pcs <= ACCORDO_PC['Bm'] and ultimo['Acc_ms'][0][0] % 12 == 11 and ultimo['Fl1'][0][0] % 12 == 11)
     controllo('10 Chiusura su Si minore', ok10, f"classi finali {sorted(pcs)}; basso {ultimo['Acc_ms'][0][0]}, Fl1 {ultimo['Fl1'][0][0]}")
+
+    # 11. nessuno scontro: seconde minori o settime maggiori (anche a distanza di ottave) tra note che suonano insieme
+    suono: dict[int, dict[int, set[int]]] = {}
+    for k in ESTENSIONE:
+        for b, pos, d, midi, _ in ev[k]:
+            for t in range(round(pos * 2), round((pos + d) * 2)):
+                suono.setdefault((b - 1) * 12 + t, {}).setdefault(k, set()).update(midi)
+    scontri = []
+    for t, per_parte in sorted(suono.items()):
+        parti_t = sorted(per_parte)
+        for i in range(len(parti_t)):
+            for j in range(i + 1, len(parti_t)):
+                if any(abs(x - y) % 12 in (1, 11) for x in per_parte[parti_t[i]] for y in per_parte[parti_t[j]]):
+                    scontri.append((t // 12 + 1, parti_t[i], parti_t[j]))
+    scontri = sorted(set(scontri))
+    controllo('11 Nessuno scontro di semitono', not scontri,
+              '; '.join(f"b.{b} {x}/{y}" for b, x, y in scontri[:6]) or 'nessuna seconda minore o settima maggiore tra parti diverse')
 
     # MIDI presente e non vuoto (a controllo di esportazione)
     mid = m21.converter.parse(str(MID))

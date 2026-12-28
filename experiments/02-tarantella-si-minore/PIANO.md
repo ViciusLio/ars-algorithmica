@@ -7,6 +7,7 @@ Correzioni fatte in corso d'opera (il piano originale si contraddiceva o era tro
 - §2: estensione dei flauti **Re4-Fa♯6** (non Re6): la terza sopra il Do♯6 del Flauto 1 è Mi6. Tessitura invariata.
 - §7, regola 4: il controllo vale per tamburello e mano sinistra presi uno per uno (una prima versione, che accettava l'unione degli strumenti, lasciava passare un tamburello mancante).
 - §7, regola 10: l'ultimo accordo contiene solo note di Si minore (Si, Re, Fa♯); il Si è al basso e al Flauto 1. Il Flauto 2, una terza sopra, finisce sul Re.
+- Dopo il primo ascolto (dissonanze segnalate): la terza sopra il Fa♯ era La naturale contro il La♯ dell'accordo di Fa♯ maggiore, e la terza sopra il Mi era un Sol♯ contro il La del basso. Il Flauto 2 ora sceglie la terza solo se non urta l'accordo (La♯ sul Fa♯, altrimenti la quarta); basso e accordo della fisarmonica sono colpi brevi (una croma); il Mandolino 2 tace dove la melodia sta a un semitono. Aggiunta la regola **11**: nessuna seconda minore o settima maggiore tra parti diverse che suonano insieme.
 - Aggiunta la regola **6b**: almeno il 75% dei tempi forti del Flauto 1 cade su note dell'accordo.
 
 Notazione: come nell'esperimento 01 (altezze scientifiche, `q.` semiminima puntata, `e` croma, `|` stanghetta).
