@@ -17,11 +17,11 @@ verification.
 | # | Experiment | What it explores |
 |---|---|---|
 | 01 | [Fuga a due voci in Re minore](experiments/01-fuga-re-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/01-fuga-re-minore/fuga-in-re-minore-ars-algo.html) | A 74-bar two-part fugue for two flutes in the style of J.S. Bach. Subject, tonal answer, invertible countersubject, inversion and strettos are derived by diatonic transformations, and a verifier checks range, parallel fifths/octaves, dissonance treatment, breathing points and every thematic entry. |
-| 02 | [Tarantella siciliana in Si minore](experiments/02-tarantella-si-minore/) | A 60-bar tarantella in 6/8 for two flutes, two mandolins, accordion and tambourine: Si minor, Si minor, then A major (the "pipe in A" pattern of the folk tarantella). It introduces the generating cell that waltz and mazurka will reuse; the verifier checks scale, accents, thirds in the second flute, bass roots and phrase closures. |
+| 02 | [Tarantella siciliana in Si minore](experiments/02-tarantella-si-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/02-tarantella-si-minore/tarantella-in-si-minore-ars-algo.html) | A 60-bar tarantella in 6/8 for two flutes, two mandolins, accordion and tambourine: Si minor, Si minor, then A major (the "pipe in A" pattern of the folk tarantella). It introduces the generating cell that waltz and mazurka will reuse; the verifier checks scale, accents, thirds in the second flute, bass roots and phrase closures. |
 
 Each experiment folder contains its own plan (`PIANO.md`), the generator, the
-verifier, the generated score and MIDI, an HTML preview (score, playback with flute
-samples and a clickable map of the form) and a README describing the form bar by bar.
+verifier, the generated score and MIDI, an HTML preview (score, playback with
+instrument samples and a clickable map of the form) and a README describing the form bar by bar.
 The experiment documents are written in Italian; the code is commented in Italian.
 
 ## Principles
@@ -47,10 +47,20 @@ cd experiments/01-fuga-re-minore
 ../../.venv/Scripts/python verifica.py    # verifies the score, writes rapporto_verifica.txt
 ```
 
+Every experiment is run the same way from its own folder, for example the tarantella:
+
+```bash
+cd experiments/02-tarantella-si-minore
+../../.venv/Scripts/python componi.py     # writes tarantella_si_minore.musicxml, .mid and the HTML preview
+../../.venv/Scripts/python verifica.py    # verifies the score, writes rapporto_verifica.txt
+```
+
 Open the `.musicxml` file with [MuseScore](https://musescore.org) to see and hear the score.
 
 ## Possible next experiments
 
+- **Waltz and mazurka** (in progress): the other two dances of the suite that starts with the
+  tarantella, built on the same generating cell (Fa#-Si-Do#-Re) in 3/4.
 - Canons and invertible counterpoint generated from constraints (a small search engine for
   countersubjects and stretto distances).
 - Four-part chorale harmonization with a rule checker.
