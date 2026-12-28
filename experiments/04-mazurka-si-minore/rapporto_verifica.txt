@@ -1,0 +1,22 @@
+RAPPORTO DI VERIFICA: Mazurka in Si minore
+
+[OK ] Strumenti: 7 parti lette
+[OK ] Lunghezza: 44 battute attese in ogni parte
+[OK ] 1 Estensioni: tutte le note nell'estensione
+[OK ] 2 Scala e alterazioni: solo le sette note di La maggiore (niente La#, niente Sol naturale)
+[OK ] 3 Battute da 6 crome: tutte da 3 quarti (3/4)
+[OK ] 4 Accenti della mazurka: tamburello su 1-2-3, basso su 1 e 3, accordo sul 2 in ogni battuta
+[OK ] 5 Flauto 2 in terza sopra: 101 attacchi in comune, di cui 15 in quarta (dove la terza urterebbe); il resto terze/decime, nessuna 5ª/8ª parallela
+[OK ] 6 Radice al basso sul 1: radice corretta in ogni battuta
+[OK ] 6b Primo tempo sull'accordo: 39/42 = 93% (estranee: b.10 cr.1, b.18 cr.1, b.42 cr.1...)
+[OK ] 7 Chiusure delle frasi: le battute 4 e 8 chiudono su note dell'accordo; A, A' su Si, B su La
+[OK ] 8 Materiale tematico: a / c (cellula): 5, a-inv: 2, b (discesa): 3
+[OK ] 9 Respiro del Flauto 1: battute con pausa: [1, 2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42]...; finestre senza pausa: []
+[OK ] 10 Chiusura su Si minore: classi finali [2, 6, 11]; basso 47, Fl1 71
+[OK ] 11 Nessuno scontro di semitono: nessuna seconda minore o settima maggiore tra parti diverse
+[OK ] 12 Basso sempre discendente: in ogni battuta il basso scende (radice, poi la nota sotto)
+[OK ] 14 Ritmo puntato: 30 figure croma puntata + semicroma nel Flauto 1
+[OK ] 13 Pausa tra le frasi: ogni frase chiude con nota lunga o nota seguita da pausa
+[OK ] MIDI: 7 tracce, durata 132.0 quarti
+
+18/18 controlli superati.

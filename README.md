@@ -17,7 +17,9 @@ verification.
 | # | Experiment | What it explores |
 |---|---|---|
 | 01 | [Fuga a due voci in Re minore](experiments/01-fuga-re-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/01-fuga-re-minore/fuga-in-re-minore-ars-algo.html) | A 74-bar two-part fugue for two flutes in the style of J.S. Bach. Subject, tonal answer, invertible countersubject, inversion and strettos are derived by diatonic transformations, and a verifier checks range, parallel fifths/octaves, dissonance treatment, breathing points and every thematic entry. |
-| 02 | [Tarantella siciliana in Si minore](experiments/02-tarantella-si-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/02-tarantella-si-minore/tarantella-in-si-minore-ars-algo.html) | A 60-bar tarantella in 6/8 for two flutes, two mandolins, accordion and tambourine: Si minor, Si minor, then A major (the "pipe in A" pattern of the folk tarantella). It introduces the generating cell that waltz and mazurka will reuse; the verifier checks scale, accents, thirds in the second flute, bass roots and phrase closures. |
+| 02 | [Tarantella siciliana in Si minore](experiments/02-tarantella-si-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/02-tarantella-si-minore/tarantella-in-si-minore-ars-algo.html) | A 60-bar tarantella in 6/8 for two flutes, two mandolins, accordion and tambourine: Si minor, Si minor, then A major (the "pipe in A" pattern of the folk tarantella). It introduces the generating cell that the waltz and the mazurka reuse; the verifier checks scale, accents, thirds in the second flute, bass roots and phrase closures. |
+| 03 | [Valzer in Fa diesis minore](experiments/03-valzer-fa-diesis-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/03-valzer-fa-diesis-minore/valzer-in-fa-diesis-minore-ars-algo.html) | A 44-bar waltz in 3/4 on the same generating cell (Fa#-Si-Do#-Re), widened: F# minor, then A major, with a "pum-ta-ta" accompaniment, thirds in the second flute and a verifier that also checks for semitone clashes between parts. |
+| 04 | [Mazurka in Si minore](experiments/04-mazurka-si-minore/) · [listen and read the score](https://viciuslio.github.io/ars-algorithmica/experiments/04-mazurka-si-minore/mazurka-in-si-minore-ars-algo.html) | A 44-bar mazurka in 3/4 closing the suite: the same cell with a dotted rhythm, the accent on the second beat, a descending bass; B minor, then A major. |
 
 Each experiment folder contains its own plan (`PIANO.md`), the generator, the
 verifier, the generated score and MIDI, an HTML preview (score, playback with
@@ -59,8 +61,6 @@ Open the `.musicxml` file with [MuseScore](https://musescore.org) to see and hea
 
 ## Possible next experiments
 
-- **Waltz and mazurka** (in progress): the other two dances of the suite that starts with the
-  tarantella, built on the same generating cell (Fa#-Si-Do#-Re) in 3/4.
 - Canons and invertible counterpoint generated from constraints (a small search engine for
   countersubjects and stretto distances).
 - Four-part chorale harmonization with a rule checker.

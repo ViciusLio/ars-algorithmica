@@ -1,0 +1,21 @@
+RAPPORTO DI VERIFICA: Valzer in Fa diesis minore
+
+[OK ] Strumenti: 7 parti lette
+[OK ] Lunghezza: 44 battute attese in ogni parte
+[OK ] 1 Estensioni: tutte le note nell'estensione
+[OK ] 2 Scala e alterazioni: solo le sette note di La maggiore (niente La#, niente Sol naturale)
+[OK ] 3 Battute da 6 crome: tutte da 3 quarti (3/4)
+[OK ] 4 Accenti del 3/4: tamburello su 1-2-3, basso sull'1, accordi sul 2 e sul 3 in ogni battuta
+[OK ] 5 Flauto 2 in terza sopra: 80 attacchi in comune, di cui 13 in quarta (dove la terza urterebbe); il resto terze/decime, nessuna 5ª/8ª parallela
+[OK ] 6 Radice al basso sul 1: radice corretta in ogni battuta
+[OK ] 6b Primo tempo sull'accordo: 36/42 = 86% (estranee: b.4 cr.1, b.9 cr.1, b.12 cr.1, b.17 cr.1, b.36 cr.1, b.41 cr.1...)
+[OK ] 7 Chiusure delle frasi: le battute 4 e 8 chiudono su note dell'accordo; A, A' su Fa#, B su La
+[OK ] 8 Materiale tematico: a / c (cellula): 5, a-inv: 2, b (discesa): 3
+[OK ] 9 Respiro del Flauto 1: battute con pausa: [1, 2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42]...; finestre senza pausa: []
+[OK ] 10 Chiusura su Fa# minore: classi finali [1, 6, 9]; basso 54, Fl1 78
+[OK ] 11 Nessuno scontro di semitono: nessuna seconda minore o settima maggiore tra parti diverse
+[OK ] 12 Pum-ta-ta: un basso e due accordi in ogni battuta
+[OK ] 13 Pausa tra le frasi: ogni frase chiude con nota lunga o nota seguita da pausa
+[OK ] MIDI: 7 tracce, durata 132.0 quarti
+
+17/17 controlli superati.
