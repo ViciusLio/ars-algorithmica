@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P357200d6c8570111ae3efd2021e09259">
+    <score-part id="P1e4252990114942f593ac6ad258229bd">
       <part-name>Oboe</part-name>
       <part-abbreviation>Ob.</part-abbreviation>
-      <score-instrument id="Id62c49cb5a94b9d1e8a2da92b82f49a3">
+      <score-instrument id="Ie41514e79f970ca9537be5a891465ec9">
         <instrument-name>Oboe</instrument-name>
         <instrument-abbreviation>Ob</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Id62c49cb5a94b9d1e8a2da92b82f49a3">
+      <midi-instrument id="Ie41514e79f970ca9537be5a891465ec9">
         <midi-channel>1</midi-channel>
         <midi-program>69</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P357200d6c8570111ae3efd2021e09259">
+  <part id="P1e4252990114942f593ac6ad258229bd">
     
     <measure implicit="no" number="1">
       <attributes>

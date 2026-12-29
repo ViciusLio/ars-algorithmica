@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pfaa515aa80d79a57e39c8f03336be5a7">
+    <score-part id="P76eb544cc68ccf1e115bee825b95d7c5">
       <part-name>Flauto I</part-name>
       <part-abbreviation>Fl. I</part-abbreviation>
-      <score-instrument id="If3ef5ffa961e7afbcdc70b6b08cb9e7f">
+      <score-instrument id="I15d16caf9c3aa1027f2f60eba742b8e9">
         <instrument-name>Flute</instrument-name>
         <instrument-abbreviation>Fl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="If3ef5ffa961e7afbcdc70b6b08cb9e7f">
+      <midi-instrument id="I15d16caf9c3aa1027f2f60eba742b8e9">
         <midi-channel>1</midi-channel>
         <midi-program>74</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pfaa515aa80d79a57e39c8f03336be5a7">
+  <part id="P76eb544cc68ccf1e115bee825b95d7c5">
     
     <measure implicit="no" number="1">
       <attributes>

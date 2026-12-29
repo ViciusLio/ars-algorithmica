@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P6502049670c51064a59b688b3e47e8ef">
+    <score-part id="Pd7bbf5c1ce9cfa382d66244c8aa6f821">
       <part-name>Tromba in Si♭</part-name>
       <part-abbreviation>Tr.</part-abbreviation>
-      <score-instrument id="I6dc6090620a2ade18f1488852bb33996">
+      <score-instrument id="Ic78350b79e1a9f0b0cad3ea523c4d0cc">
         <instrument-name>Trumpet</instrument-name>
         <instrument-abbreviation>Tpt</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I6dc6090620a2ade18f1488852bb33996">
+      <midi-instrument id="Ic78350b79e1a9f0b0cad3ea523c4d0cc">
         <midi-channel>1</midi-channel>
         <midi-program>57</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P6502049670c51064a59b688b3e47e8ef">
+  <part id="Pd7bbf5c1ce9cfa382d66244c8aa6f821">
     
     <measure implicit="no" number="1">
       <attributes>

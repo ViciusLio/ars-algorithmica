@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pde306c47494d514f14a074bceb9373df">
+    <score-part id="Pf75c502680387f55fc8b0d902f564a71">
       <part-name>Trombone II</part-name>
       <part-abbreviation>Tbn. II</part-abbreviation>
-      <score-instrument id="I4068c32ad169cceaf4af4dd9cb728de6">
+      <score-instrument id="I9359c31208ce0002f4babb31d9b1302a">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I4068c32ad169cceaf4af4dd9cb728de6">
+      <midi-instrument id="I9359c31208ce0002f4babb31d9b1302a">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pde306c47494d514f14a074bceb9373df">
+  <part id="Pf75c502680387f55fc8b0d902f564a71">
     
     <measure implicit="no" number="1">
       <attributes>

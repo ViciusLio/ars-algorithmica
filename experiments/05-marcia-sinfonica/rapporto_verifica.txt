@@ -24,7 +24,7 @@ Avvisi di tessitura (da valutare, non difetti):
    Tb1: 81 note su 228 con 1-2 tagli addizionali
    Tb1: 8 note fuori dalla zona comoda 40-70 (suono reale 71-72)
    Tb2: 6 note su 124 con 1-2 tagli addizionali
-   Eu: 7 note su 236 con 1-2 tagli addizionali
+   Eu: 30 note su 236 con 1-2 tagli addizionali
    Tu: 53 note su 222 con 1-2 tagli addizionali
 Note nel MIDI (attese 5268): 0 difetti
 Canto e controcanto (contrappunto invertibile, nessuna quinta parallela): 0 difetti

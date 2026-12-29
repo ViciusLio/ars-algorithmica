@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pc362d8198ec9dee6ea3a3bebbdd29642">
+    <score-part id="Pf7f1af8490ad60e3c5e18bad4a3260aa">
       <part-name>Corno I in Fa</part-name>
       <part-abbreviation>Cr. I</part-abbreviation>
-      <score-instrument id="I69b715c44b5fad13ed2591c6046c2187">
+      <score-instrument id="Ib8131011ecea6b04aea0558d96faee99">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I69b715c44b5fad13ed2591c6046c2187">
+      <midi-instrument id="Ib8131011ecea6b04aea0558d96faee99">
         <midi-channel>1</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pc362d8198ec9dee6ea3a3bebbdd29642">
+  <part id="Pf7f1af8490ad60e3c5e18bad4a3260aa">
     
     <measure implicit="no" number="1">
       <attributes>

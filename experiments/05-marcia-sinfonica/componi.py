@@ -42,7 +42,7 @@ STRUMENTI = {
     'Cr4':  ('Corno IV in Si♭', 'Cr. IV', m21.instrument.Horn, 60, 'M2', -1, 'sol', (35, 77)),
     'Tb1':  ('Trombone I', 'Tbn. I', m21.instrument.Trombone, 57, 'P1', -3, 'tenore', (40, 72)),
     'Tb2':  ('Trombone II', 'Tbn. II', m21.instrument.Trombone, 57, 'P1', -3, 'fa', (40, 72)),
-    'Eu':   ('Euphonium in Si♭', 'Euph.', m21.instrument.Trombone, 57, 'M9', -1, 'sol', (34, 72)),
+    'Eu':   ('Euphonium', 'Euph.', m21.instrument.Trombone, 57, 'P1', -3, 'fa', (34, 72)),
     'Tu':   ('Tuba', 'Tuba', m21.instrument.Tuba, 58, 'P1', -3, 'fa', (28, 65)),
     'Tam':  ('Tamburo', 'Tamb.', m21.instrument.SnareDrum, None, None, None, 'perc', None),
     'Gc':   ('Grancassa', 'Gr. c.', m21.instrument.BassDrum, None, None, None, 'perc', None),

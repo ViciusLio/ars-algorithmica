@@ -21,261 +21,261 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pc9bb06b223b2e55e3ffce5793d66f6a7">
+    <score-part id="P607b304d950c2cdaa3044d17c217faa1">
       <part-name>Ottavino</part-name>
       <part-abbreviation>Ott.</part-abbreviation>
-      <score-instrument id="I9d1d3acfe23810cb9a00a5be13f32679">
+      <score-instrument id="I11bb5ca021709beb966a42d83b04f111">
         <instrument-name>Piccolo</instrument-name>
         <instrument-abbreviation>Picc</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I9d1d3acfe23810cb9a00a5be13f32679">
+      <midi-instrument id="I11bb5ca021709beb966a42d83b04f111">
         <midi-channel>1</midi-channel>
         <midi-program>73</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pab0351e0b78bc6077d7c3e41ea573a81">
+    <score-part id="P819418641cbbc1e2eba7f9c7d2d65cc8">
       <part-name>Flauto I</part-name>
       <part-abbreviation>Fl. I</part-abbreviation>
-      <score-instrument id="I76b45ffbb9bc1fccf759af269a31be05">
+      <score-instrument id="Id0a7d92481d46e93701920405a64f13b">
         <instrument-name>Flute</instrument-name>
         <instrument-abbreviation>Fl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I76b45ffbb9bc1fccf759af269a31be05">
+      <midi-instrument id="Id0a7d92481d46e93701920405a64f13b">
         <midi-channel>2</midi-channel>
         <midi-program>74</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P48f21f97dcc9dfb16670f0a5b02cab91">
+    <score-part id="Pcbd23622f0ff15fba5279ea8aa80a757">
       <part-name>Oboe</part-name>
       <part-abbreviation>Ob.</part-abbreviation>
-      <score-instrument id="Ic4bb3f7fdeb0400af60458ddf6c9e05e">
+      <score-instrument id="I467adf9718de9b91198d3e6e38b35470">
         <instrument-name>Oboe</instrument-name>
         <instrument-abbreviation>Ob</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ic4bb3f7fdeb0400af60458ddf6c9e05e">
+      <midi-instrument id="I467adf9718de9b91198d3e6e38b35470">
         <midi-channel>3</midi-channel>
         <midi-program>69</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pc8f4612a92edf0be697ebeb2fd58112d">
+    <score-part id="Pf88aac450cdede65ebfaacc92a5ae36e">
       <part-name>Clarinetto I in Si♭</part-name>
       <part-abbreviation>Cl. I</part-abbreviation>
-      <score-instrument id="I9787a00753b3d0095b487218825b83f0">
+      <score-instrument id="If1f46e1106e5d3914508e96c01810bd5">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I9787a00753b3d0095b487218825b83f0">
+      <midi-instrument id="If1f46e1106e5d3914508e96c01810bd5">
         <midi-channel>4</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P7f341a116ce317acb835125cd6bb5499">
+    <score-part id="P8611e2feb46eb9ac2e138c4acfaf9126">
       <part-name>Clarinetto II in Si♭</part-name>
       <part-abbreviation>Cl. II</part-abbreviation>
-      <score-instrument id="I641fa165946eb98062d5b7329dbb03ce">
+      <score-instrument id="I9c75c8bad88f0b127a361fa084e30e72">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I641fa165946eb98062d5b7329dbb03ce">
+      <midi-instrument id="I9c75c8bad88f0b127a361fa084e30e72">
         <midi-channel>5</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P6055312a60b1ce35224548c7ff533261">
+    <score-part id="Pf78f2693c45556ce05990e107637abf3">
       <part-name>Clarinetto III in Si♭</part-name>
       <part-abbreviation>Cl. III</part-abbreviation>
-      <score-instrument id="I4d036ac3a00e33795054ef57b5e9cb2e">
+      <score-instrument id="Ia19266b212766ded8e402adac6710118">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I4d036ac3a00e33795054ef57b5e9cb2e">
+      <midi-instrument id="Ia19266b212766ded8e402adac6710118">
         <midi-channel>6</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pbae7f50852d7746fc00bc08ba7e8492a">
+    <score-part id="P4a0a1962a33d9e4e65b5e8b0f98d7c15">
       <part-name>Sax contralto in Mi♭</part-name>
       <part-abbreviation>Sax A.</part-abbreviation>
-      <score-instrument id="Ie8df24e24af8b73f89a7310024acdac8">
+      <score-instrument id="If3e99d88466e9c5d21a2194f4b144be9">
         <instrument-name>Alto Saxophone</instrument-name>
         <instrument-abbreviation>A Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ie8df24e24af8b73f89a7310024acdac8">
+      <midi-instrument id="If3e99d88466e9c5d21a2194f4b144be9">
         <midi-channel>7</midi-channel>
         <midi-program>66</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pae936a8acbc22204a1dde615bb1f4d95">
+    <score-part id="Paab94b0c2faf38ffe37092a6f6ffaedb">
       <part-name>Sax tenore in Si♭</part-name>
       <part-abbreviation>Sax T.</part-abbreviation>
-      <score-instrument id="Ie87705cb628e95139f3dbce420b63a49">
+      <score-instrument id="Ib528566c9028e6b9023af3c3a3b32873">
         <instrument-name>Tenor Saxophone</instrument-name>
         <instrument-abbreviation>T Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ie87705cb628e95139f3dbce420b63a49">
+      <midi-instrument id="Ib528566c9028e6b9023af3c3a3b32873">
         <midi-channel>8</midi-channel>
         <midi-program>67</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P5fd6411140fa9a4f936798cafd2fa8b0">
+    <score-part id="P8007094e466108a54adb576295fcfcd7">
       <part-name>Sax baritono in Mi♭</part-name>
       <part-abbreviation>Sax Bar.</part-abbreviation>
-      <score-instrument id="I58692c2b7cce17c54ecf13be069ee0d7">
+      <score-instrument id="I9c95cb4b57bf8504d91397830ed191fe">
         <instrument-name>Baritone Saxophone</instrument-name>
         <instrument-abbreviation>Bar Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I58692c2b7cce17c54ecf13be069ee0d7">
+      <midi-instrument id="I9c95cb4b57bf8504d91397830ed191fe">
         <midi-channel>9</midi-channel>
         <midi-program>68</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P1d4fa4322dd7e7dbb2c0bc7a40f52b4e">
+    <score-part id="Pce4cef134669ddbb52afa984b44df168">
       <part-name>Tromba in Si♭</part-name>
       <part-abbreviation>Tr.</part-abbreviation>
-      <score-instrument id="I5c7ead69d884a070df05d6acda824828">
+      <score-instrument id="I423b6a5f58673966a72df1d9611bfe70">
         <instrument-name>Trumpet</instrument-name>
         <instrument-abbreviation>Tpt</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I5c7ead69d884a070df05d6acda824828">
+      <midi-instrument id="I423b6a5f58673966a72df1d9611bfe70">
         <midi-channel>11</midi-channel>
         <midi-program>57</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P4b516c663a2bc95da7250edd89869cb1">
+    <score-part id="P5b481d3ebbbc7bed30e3f5cda4877dab">
       <part-name>Corno I in Fa</part-name>
       <part-abbreviation>Cr. I</part-abbreviation>
-      <score-instrument id="I45f451c2fcba25f252fe712e9a6ecb69">
+      <score-instrument id="I22447318c25255acae9aeb319a10628a">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I45f451c2fcba25f252fe712e9a6ecb69">
+      <midi-instrument id="I22447318c25255acae9aeb319a10628a">
         <midi-channel>12</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pccd02cc9db4776a1f027e679710f9cd8">
+    <score-part id="Pd11e472c97373eeca94b4e66f73ff1a0">
       <part-name>Corno II in Fa</part-name>
       <part-abbreviation>Cr. II</part-abbreviation>
-      <score-instrument id="I3131d4e35e91bc0ea697f2dd613cf1c5">
+      <score-instrument id="I38745d6eaa84aae965f3d16b2e8f931e">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I3131d4e35e91bc0ea697f2dd613cf1c5">
+      <midi-instrument id="I38745d6eaa84aae965f3d16b2e8f931e">
         <midi-channel>13</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pf19a793c1a53006c5e748c6c14683f58">
+    <score-part id="Pffb4f7e38b09a4081d2e03764d88bcef">
       <part-name>Corno III in Si♭</part-name>
       <part-abbreviation>Cr. III</part-abbreviation>
-      <score-instrument id="I8fef868308eac864f7656881f0259bdf">
+      <score-instrument id="I71a1fe327fcddb9ab0be0eec408f0b41">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I8fef868308eac864f7656881f0259bdf">
+      <midi-instrument id="I71a1fe327fcddb9ab0be0eec408f0b41">
         <midi-channel>14</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P800c72c1a174f4a13b777c283f1822c5">
+    <score-part id="P34eaeb6d0dd52806a180e4c4ecdda705">
       <part-name>Corno IV in Si♭</part-name>
       <part-abbreviation>Cr. IV</part-abbreviation>
-      <score-instrument id="Icd34c6695299b28db748b85b7ef0b21a">
+      <score-instrument id="I6b12afc3cd590c5889d7c994194644db">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Icd34c6695299b28db748b85b7ef0b21a">
+      <midi-instrument id="I6b12afc3cd590c5889d7c994194644db">
         <midi-channel>15</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P8e22c98746554a5e472304c4dbbc5b8b">
+    <score-part id="P86746f19398522ceaa775b8397c0dd98">
       <part-name>Trombone I</part-name>
       <part-abbreviation>Tbn. I</part-abbreviation>
-      <score-instrument id="Iff25e591a1e6d3fb0586c136c86316e5">
+      <score-instrument id="I2fed380816be6348d71b0f6548149491">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Iff25e591a1e6d3fb0586c136c86316e5">
+      <midi-instrument id="I2fed380816be6348d71b0f6548149491">
         <midi-channel>16</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P6bcb77380e5bb11f15faf10ac07cdb1f">
+    <score-part id="Pea7a9e43097731568a9b4a6730789e1c">
       <part-name>Trombone II</part-name>
       <part-abbreviation>Tbn. II</part-abbreviation>
-      <score-instrument id="I9a2be8eee0e48fe2b5d16fee92b98c54">
+      <score-instrument id="I046852533388a8c773807230ca2940c8">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I9a2be8eee0e48fe2b5d16fee92b98c54">
+      <midi-instrument id="I046852533388a8c773807230ca2940c8">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P70301c817470fbcdf101145ce57d2b71">
-      <part-name>Euphonium in Si♭</part-name>
+    <score-part id="P4e0ff75d9e0bfbcbba2fca257181a5ce">
+      <part-name>Euphonium</part-name>
       <part-abbreviation>Euph.</part-abbreviation>
-      <score-instrument id="I188b62d2344417ea2eebc6bf80a1a794">
+      <score-instrument id="Icc4d97b00c57cb28f7424d98b00d80ee">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I188b62d2344417ea2eebc6bf80a1a794">
+      <midi-instrument id="Icc4d97b00c57cb28f7424d98b00d80ee">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P391beb7c17e6b4f1910478e57e8a593f">
+    <score-part id="P29840280e94926053fc770652fd6ae0c">
       <part-name>Tuba</part-name>
       <part-abbreviation>Tuba</part-abbreviation>
-      <score-instrument id="If412c4a8b5290b4952a3904361517f02">
+      <score-instrument id="I42f242e035b2e3137730bd4dc1e975ce">
         <instrument-name>Tuba</instrument-name>
         <instrument-abbreviation>Tba</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="If412c4a8b5290b4952a3904361517f02">
+      <midi-instrument id="I42f242e035b2e3137730bd4dc1e975ce">
         <midi-channel>1</midi-channel>
         <midi-program>59</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pebe30a48590cd34d2028af4a302d87cb">
+    <score-part id="P78197f46b45228a810d9e2af4ae918f4">
       <part-name>Tamburo</part-name>
       <part-abbreviation>Tamb.</part-abbreviation>
-      <score-instrument id="Ic0431217606e8fa43ab542b16081d66e">
+      <score-instrument id="I4d0e5228d68d2a03f8f073e3d03e796b">
         <instrument-name>Snare Drum</instrument-name>
         <instrument-abbreviation>Sn Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ic0431217606e8fa43ab542b16081d66e">
+      <midi-instrument id="I4d0e5228d68d2a03f8f073e3d03e796b">
         <midi-channel>10</midi-channel>
         <midi-unpitched>39</midi-unpitched>
       </midi-instrument>
     </score-part>
-    <score-part id="P6fbfe9f45c6d4d592f430e100b51b3cf">
+    <score-part id="Pa0bc1aefd3015dda6addb383abe14486">
       <part-name>Grancassa</part-name>
       <part-abbreviation>Gr. c.</part-abbreviation>
-      <score-instrument id="I1ed176de800e86b0c1fcfc0655e60bde">
+      <score-instrument id="I616a8ce3d5b0576612d4146f40bb1cf5">
         <instrument-name>Bass Drum</instrument-name>
         <instrument-abbreviation>B Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I1ed176de800e86b0c1fcfc0655e60bde">
+      <midi-instrument id="I616a8ce3d5b0576612d4146f40bb1cf5">
         <midi-channel>10</midi-channel>
         <midi-unpitched>36</midi-unpitched>
       </midi-instrument>
     </score-part>
-    <score-part id="P11797519c0e91a7701e6d098e37356e9">
+    <score-part id="P6669499e97d0995d7198d0f9f15e0604">
       <part-name>Piatti</part-name>
       <part-abbreviation>Piatti</part-abbreviation>
-      <score-instrument id="I06257cd0ea711500b832f2bd989c5d77">
+      <score-instrument id="Ie4cd95f81fe0b709d58e15202b0d0c26">
         <instrument-name>Crash Cymbals</instrument-name>
         <instrument-abbreviation>Cym</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I06257cd0ea711500b832f2bd989c5d77">
+      <midi-instrument id="Ie4cd95f81fe0b709d58e15202b0d0c26">
         <midi-channel>10</midi-channel>
         <midi-unpitched>50</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pc9bb06b223b2e55e3ffce5793d66f6a7">
+  <part id="P607b304d950c2cdaa3044d17c217faa1">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -4548,7 +4548,7 @@
     </measure>
   </part>
   
-  <part id="Pab0351e0b78bc6077d7c3e41ea573a81">
+  <part id="P819418641cbbc1e2eba7f9c7d2d65cc8">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -8957,7 +8957,7 @@
     </measure>
   </part>
   
-  <part id="P48f21f97dcc9dfb16670f0a5b02cab91">
+  <part id="Pcbd23622f0ff15fba5279ea8aa80a757">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -13850,7 +13850,7 @@
     </measure>
   </part>
   
-  <part id="Pc8f4612a92edf0be697ebeb2fd58112d">
+  <part id="Pf88aac450cdede65ebfaacc92a5ae36e">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -22089,7 +22089,7 @@
     </measure>
   </part>
   
-  <part id="P7f341a116ce317acb835125cd6bb5499">
+  <part id="P8611e2feb46eb9ac2e138c4acfaf9126">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -23647,7 +23647,7 @@
     </measure>
   </part>
   
-  <part id="P6055312a60b1ce35224548c7ff533261">
+  <part id="Pf78f2693c45556ce05990e107637abf3">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -25250,7 +25250,7 @@
     </measure>
   </part>
   
-  <part id="Pbae7f50852d7746fc00bc08ba7e8492a">
+  <part id="P4a0a1962a33d9e4e65b5e8b0f98d7c15">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -31473,7 +31473,7 @@
     </measure>
   </part>
   
-  <part id="Pae936a8acbc22204a1dde615bb1f4d95">
+  <part id="Paab94b0c2faf38ffe37092a6f6ffaedb">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -33993,7 +33993,7 @@
     </measure>
   </part>
   
-  <part id="P5fd6411140fa9a4f936798cafd2fa8b0">
+  <part id="P8007094e466108a54adb576295fcfcd7">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -37278,7 +37278,7 @@
     </measure>
   </part>
   
-  <part id="P1d4fa4322dd7e7dbb2c0bc7a40f52b4e">
+  <part id="Pce4cef134669ddbb52afa984b44df168">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -39307,7 +39307,7 @@
     </measure>
   </part>
   
-  <part id="P4b516c663a2bc95da7250edd89869cb1">
+  <part id="P5b481d3ebbbc7bed30e3f5cda4877dab">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -43056,7 +43056,7 @@
     </measure>
   </part>
   
-  <part id="Pccd02cc9db4776a1f027e679710f9cd8">
+  <part id="Pd11e472c97373eeca94b4e66f73ff1a0">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -46827,7 +46827,7 @@
     </measure>
   </part>
   
-  <part id="Pf19a793c1a53006c5e748c6c14683f58">
+  <part id="Pffb4f7e38b09a4081d2e03764d88bcef">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -50544,7 +50544,7 @@
     </measure>
   </part>
   
-  <part id="P800c72c1a174f4a13b777c283f1822c5">
+  <part id="P34eaeb6d0dd52806a180e4c4ecdda705">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -54318,7 +54318,7 @@
     </measure>
   </part>
   
-  <part id="P8e22c98746554a5e472304c4dbbc5b8b">
+  <part id="P86746f19398522ceaa775b8397c0dd98">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -56842,7 +56842,7 @@
     </measure>
   </part>
   
-  <part id="P6bcb77380e5bb11f15faf10ac07cdb1f">
+  <part id="Pea7a9e43097731568a9b4a6730789e1c">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -58410,27 +58410,22 @@
     </measure>
   </part>
   
-  <part id="P70301c817470fbcdf101145ce57d2b71">
+  <part id="P4e0ff75d9e0bfbcbba2fca257181a5ce">
     
     <measure implicit="no" number="1">
       <attributes>
         <divisions>10080</divisions>
         <key>
-          <fifths>-1</fifths>
+          <fifths>-3</fifths>
         </key>
         <time>
           <beats>4</beats>
           <beat-type>4</beat-type>
         </time>
         <clef>
-          <sign>G</sign>
-          <line>2</line>
+          <sign>F</sign>
+          <line>4</line>
         </clef>
-        <transpose>
-          <diatonic>-1</diatonic>
-          <chromatic>-2</chromatic>
-          <octave-change>-1</octave-change>
-        </transpose>
       </attributes>
       <direction>
         <direction-type>
@@ -58461,8 +58456,8 @@
       </direction>
       <note dynamics="93.33">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58472,16 +58467,17 @@
     <measure implicit="no" number="2">
       <note dynamics="93.33">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="93.33">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -58491,8 +58487,8 @@
     <measure implicit="no" number="3">
       <note dynamics="93.33">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58502,29 +58498,29 @@
     <measure implicit="no" number="4">
       <note dynamics="93.33">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="93.33">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
     </measure>
     
     <measure implicit="no" number="5">
       <note dynamics="93.33">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58534,8 +58530,8 @@
     <measure implicit="no" number="6">
       <note dynamics="93.33">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58545,8 +58541,9 @@
     <measure implicit="no" number="7">
       <note dynamics="93.33">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58556,8 +58553,9 @@
     <measure implicit="no" number="8">
       <note dynamics="93.33">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58580,8 +58578,8 @@
       </direction>
       <note dynamics="57.78">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58591,8 +58589,8 @@
     <measure implicit="no" number="10">
       <note dynamics="57.78">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58602,8 +58600,8 @@
     <measure implicit="no" number="11">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58613,16 +58611,17 @@
     <measure implicit="no" number="12">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -58637,8 +58636,9 @@
       </note>
       <note dynamics="84.44">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -58646,8 +58646,8 @@
       </note>
       <note dynamics="84.44">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -58657,8 +58657,8 @@
     <measure implicit="no" number="14">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58668,24 +58668,8 @@
     <measure implicit="no" number="15">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="57.78">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="57.78">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -58693,7 +58677,24 @@
       <note dynamics="57.78">
         <pitch>
           <step>C</step>
-          <octave>5</octave>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="57.78">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="57.78">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -58708,8 +58709,8 @@
       </note>
       <note dynamics="84.44">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -58717,8 +58718,9 @@
       </note>
       <note dynamics="84.44">
         <pitch>
-          <step>C</step>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -58728,8 +58730,9 @@
     <measure implicit="no" number="17">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58739,8 +58742,8 @@
     <measure implicit="no" number="18">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58750,8 +58753,8 @@
     <measure implicit="no" number="19">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58761,8 +58764,9 @@
     <measure implicit="no" number="20">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58772,8 +58776,9 @@
     <measure implicit="no" number="21">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58783,8 +58788,8 @@
     <measure implicit="no" number="22">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58794,8 +58799,8 @@
     <measure implicit="no" number="23">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58805,8 +58810,8 @@
     <measure implicit="no" number="24">
       <note dynamics="57.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58816,22 +58821,9 @@
     <measure implicit="no" number="25">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>40320</duration>
-        <type>whole</type>
-        <accidental>sharp</accidental>
-      </note>
-    </measure>
-    
-    <measure implicit="no" number="26">
-      <note dynamics="57.78">
-        <pitch>
-          <step>C</step>
+          <step>B</step>
           <alter>0</alter>
-          <octave>5</octave>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58839,11 +58831,25 @@
       </note>
     </measure>
     
+    <measure implicit="no" number="26">
+      <note dynamics="57.78">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>40320</duration>
+        <type>whole</type>
+        <accidental>flat</accidental>
+      </note>
+    </measure>
+    
     <measure implicit="no" number="27">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58853,16 +58859,18 @@
     <measure implicit="no" number="28">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -58872,8 +58880,9 @@
     <measure implicit="no" number="29">
       <note dynamics="57.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -58896,24 +58905,26 @@
       </direction>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -58923,44 +58934,45 @@
     <measure implicit="no" number="31">
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>up</stem>
-        <beam number="1">begin</beam>
       </note>
       <note dynamics="95.56">
         <pitch>
           <step>F</step>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -58970,25 +58982,26 @@
     <measure implicit="no" number="32">
       <note dynamics="95.56">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -58998,33 +59011,33 @@
     <measure implicit="no" number="33">
       <note dynamics="95.56">
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
           <step>A</step>
-          <octave>4</octave>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59034,25 +59047,25 @@
     <measure implicit="no" number="34">
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -59060,8 +59073,8 @@
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -59071,16 +59084,17 @@
     <measure implicit="no" number="35">
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -59089,8 +59103,8 @@
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -59099,8 +59113,9 @@
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59110,9 +59125,9 @@
     <measure implicit="no" number="36">
       <note dynamics="95.56">
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59120,17 +59135,17 @@
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59138,8 +59153,8 @@
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59149,17 +59164,9 @@
     <measure implicit="no" number="37">
       <note dynamics="95.56">
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
           <step>A</step>
-          <octave>4</octave>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59167,8 +59174,16 @@
       <note dynamics="95.56">
         <pitch>
           <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
           <alter>0</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -59177,8 +59192,9 @@
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -59188,24 +59204,25 @@
     <measure implicit="no" number="38">
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59215,8 +59232,37 @@
     <measure implicit="no" number="39">
       <note dynamics="95.56">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59224,35 +59270,7 @@
       <note dynamics="95.56">
         <pitch>
           <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>up</stem>
-        <beam number="1">begin</beam>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>up</stem>
-        <beam number="1">end</beam>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59262,12 +59280,147 @@
     <measure implicit="no" number="40">
       <note dynamics="95.56">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    
+    <measure implicit="no" number="41">
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    
+    <measure implicit="no" number="42">
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    
+    <measure implicit="no" number="43">
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    
+    <measure implicit="no" number="44">
+      <note dynamics="95.56">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    
+    <measure implicit="no" number="45">
+      <note dynamics="95.56">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+      </note>
+      <note dynamics="95.56">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
@@ -59278,153 +59431,24 @@
         <duration>10080</duration>
         <type>quarter</type>
       </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    
-    <measure implicit="no" number="41">
-      <note dynamics="95.56">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    
-    <measure implicit="no" number="42">
-      <note dynamics="95.56">
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    
-    <measure implicit="no" number="43">
-      <note dynamics="95.56">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    
-    <measure implicit="no" number="44">
-      <note dynamics="95.56">
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    
-    <measure implicit="no" number="45">
-      <note dynamics="95.56">
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="95.56">
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
     </measure>
     
     <measure implicit="no" number="46">
       <note dynamics="95.56">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59434,34 +59458,34 @@
     <measure implicit="no" number="47">
       <note dynamics="95.56">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>C</step>
-          <alter>0</alter>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <accidental>natural</accidental>
+        <accidental>flat</accidental>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59471,24 +59495,26 @@
     <measure implicit="no" number="48">
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59498,16 +59524,17 @@
     <measure implicit="no" number="49">
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="95.56">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59517,8 +59544,8 @@
     <measure implicit="no" number="50">
       <note dynamics="95.56">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59541,8 +59568,9 @@
       </direction>
       <note dynamics="40.00">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59552,8 +59580,8 @@
     <measure implicit="no" number="52">
       <note dynamics="40.00">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59563,8 +59591,9 @@
     <measure implicit="no" number="53">
       <note dynamics="40.00">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59574,8 +59603,8 @@
     <measure implicit="no" number="54">
       <note dynamics="40.00">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59585,8 +59614,8 @@
     <measure implicit="no" number="55">
       <note dynamics="40.00">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59596,8 +59625,8 @@
     <measure implicit="no" number="56">
       <note dynamics="40.00">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59607,8 +59636,9 @@
     <measure implicit="no" number="57">
       <note dynamics="40.00">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59618,8 +59648,8 @@
     <measure implicit="no" number="58">
       <note dynamics="40.00">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59642,8 +59672,8 @@
       </direction>
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59653,8 +59683,8 @@
     <measure implicit="no" number="60">
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59664,9 +59694,9 @@
     <measure implicit="no" number="61">
       <note dynamics="60.00">
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59682,16 +59712,17 @@
       </note>
       <note dynamics="86.67">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="86.67">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59701,8 +59732,8 @@
     <measure implicit="no" number="63">
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59712,8 +59743,9 @@
     <measure implicit="no" number="64">
       <note dynamics="60.00">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59723,8 +59755,8 @@
     <measure implicit="no" number="65">
       <note dynamics="60.00">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59734,21 +59766,21 @@
     <measure implicit="no" number="66">
       <note dynamics="60.00">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
     </measure>
     
     <measure implicit="no" number="67">
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59758,8 +59790,8 @@
     <measure implicit="no" number="68">
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59769,8 +59801,8 @@
     <measure implicit="no" number="69">
       <note dynamics="60.00">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59780,8 +59812,9 @@
     <measure implicit="no" number="70">
       <note dynamics="60.00">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59791,8 +59824,8 @@
     <measure implicit="no" number="71">
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59802,8 +59835,8 @@
     <measure implicit="no" number="72">
       <note dynamics="60.00">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59813,8 +59846,9 @@
     <measure implicit="no" number="73">
       <note dynamics="60.00">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -59829,18 +59863,18 @@
       </note>
       <note dynamics="86.67">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>0</alter>
+          <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note dynamics="86.67">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59863,18 +59897,19 @@
       </direction>
       <note dynamics="97.78">
         <pitch>
-          <step>C</step>
-          <alter>0</alter>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <accidental>natural</accidental>
+        <accidental>flat</accidental>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59884,17 +59919,17 @@
     <measure implicit="no" number="76">
       <note dynamics="97.78">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59904,17 +59939,17 @@
     <measure implicit="no" number="77">
       <note dynamics="97.78">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59925,24 +59960,26 @@
     <measure implicit="no" number="78">
       <note dynamics="97.78">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -59952,16 +59989,18 @@
     <measure implicit="no" number="79">
       <note dynamics="97.78">
         <pitch>
-          <step>C</step>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59971,16 +60010,17 @@
     <measure implicit="no" number="80">
       <note dynamics="97.78">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -59990,17 +60030,17 @@
     <measure implicit="no" number="81">
       <note dynamics="97.78">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60010,26 +60050,27 @@
     <measure implicit="no" number="82">
       <note dynamics="97.78">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>4</octave>
+          <step>B</step>
+          <alter>0</alter>
+          <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60039,25 +60080,25 @@
     <measure implicit="no" number="83">
       <note dynamics="97.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60067,16 +60108,17 @@
     <measure implicit="no" number="84">
       <note dynamics="97.78">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>D</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60086,9 +60128,9 @@
     <measure implicit="no" number="85">
       <note dynamics="97.78">
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60096,16 +60138,16 @@
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60115,17 +60157,18 @@
     <measure implicit="no" number="86">
       <note dynamics="97.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60135,25 +60178,25 @@
     <measure implicit="no" number="87">
       <note dynamics="97.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60163,16 +60206,16 @@
     <measure implicit="no" number="88">
       <note dynamics="97.78">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60182,24 +60225,25 @@
     <measure implicit="no" number="89">
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60209,8 +60253,8 @@
     <measure implicit="no" number="90">
       <note dynamics="97.78">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -60233,24 +60277,26 @@
       </direction>
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60260,44 +60306,45 @@
     <measure implicit="no" number="92">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>up</stem>
-        <beam number="1">begin</beam>
       </note>
       <note dynamics="108.89">
         <pitch>
           <step>F</step>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60307,25 +60354,26 @@
     <measure implicit="no" number="93">
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60335,33 +60383,33 @@
     <measure implicit="no" number="94">
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
           <step>A</step>
-          <octave>4</octave>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60371,25 +60419,25 @@
     <measure implicit="no" number="95">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -60397,8 +60445,8 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -60408,24 +60456,26 @@
     <measure implicit="no" number="96">
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60435,9 +60485,9 @@
     <measure implicit="no" number="97">
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>0</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60445,9 +60495,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60455,40 +60505,41 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <accidental>sharp</accidental>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>C</step>
+          <step>B</step>
           <alter>0</alter>
-          <octave>5</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
         <accidental>natural</accidental>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <accidental>flat</accidental>
       </note>
     </measure>
     
     <measure implicit="no" number="98">
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>0</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60496,9 +60547,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -60507,8 +60558,8 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -60518,76 +60569,76 @@
     <measure implicit="no" number="99">
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
+        <accidental>natural</accidental>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
         <accidental>sharp</accidental>
       </note>
       <note dynamics="108.89">
         <pitch>
           <step>E</step>
-          <alter>1</alter>
-          <octave>4</octave>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <accidental>sharp</accidental>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
     </measure>
     
     <measure implicit="no" number="100">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
         <accidental>sharp</accidental>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <accidental>sharp</accidental>
-        <stem>up</stem>
-        <beam number="1">begin</beam>
       </note>
       <note dynamics="108.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
         <accidental>sharp</accidental>
-        <stem>up</stem>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>E</step>
+          <alter>0</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>natural</accidental>
+        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60595,9 +60646,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60608,9 +60659,9 @@
     <measure implicit="no" number="101">
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>0</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60618,19 +60669,19 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60641,9 +60692,9 @@
     <measure implicit="no" number="102">
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>0</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60651,9 +60702,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60661,18 +60712,18 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60683,9 +60734,9 @@
     <measure implicit="no" number="103">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60693,9 +60744,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>0</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60703,9 +60754,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>15120</duration>
         <type>quarter</type>
@@ -60714,9 +60765,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
@@ -60727,9 +60778,9 @@
     <measure implicit="no" number="104">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60737,9 +60788,9 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60749,19 +60800,19 @@
     <measure implicit="no" number="105">
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>0</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
+          <step>G</step>
           <alter>1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60772,17 +60823,26 @@
     <measure implicit="no" number="106">
       <note dynamics="108.89">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60790,44 +60850,37 @@
       <note dynamics="108.89">
         <pitch>
           <step>E</step>
-          <octave>4</octave>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-      </note>
-      <note dynamics="108.89">
-        <pitch>
-          <step>F</step>
-          <alter>0</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <accidental>natural</accidental>
+        <accidental>flat</accidental>
       </note>
     </measure>
     
     <measure implicit="no" number="107">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>F</step>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60837,18 +60890,18 @@
     <measure implicit="no" number="108">
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60858,25 +60911,26 @@
     <measure implicit="no" number="109">
       <note dynamics="108.89">
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
@@ -60886,16 +60940,17 @@
     <measure implicit="no" number="110">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
@@ -60905,8 +60960,8 @@
     <measure implicit="no" number="111">
       <note dynamics="108.89">
         <pitch>
-          <step>A</step>
-          <octave>4</octave>
+          <step>G</step>
+          <octave>3</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -60917,7 +60972,7 @@
     </measure>
   </part>
   
-  <part id="P391beb7c17e6b4f1910478e57e8a593f">
+  <part id="P29840280e94926053fc770652fd6ae0c">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -64331,7 +64386,7 @@
     </measure>
   </part>
   
-  <part id="Pebe30a48590cd34d2028af4a302d87cb">
+  <part id="P78197f46b45228a810d9e2af4ae918f4">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -69189,7 +69244,7 @@
     </measure>
   </part>
   
-  <part id="P6fbfe9f45c6d4d592f430e100b51b3cf">
+  <part id="Pa0bc1aefd3015dda6addb383abe14486">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -72124,7 +72179,7 @@
     </measure>
   </part>
   
-  <part id="P11797519c0e91a7701e6d098e37356e9">
+  <part id="P6669499e97d0995d7198d0f9f15e0604">
     
     <measure implicit="no" number="1">
       <attributes>

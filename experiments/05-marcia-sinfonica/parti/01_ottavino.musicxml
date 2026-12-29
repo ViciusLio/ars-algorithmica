@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P3bd97e1d45226d71609d5bb7f23e7cac">
+    <score-part id="P44ea3fc502e69d0adb9339f440492194">
       <part-name>Ottavino</part-name>
       <part-abbreviation>Ott.</part-abbreviation>
-      <score-instrument id="I85175fa8c4ae78a9160133b037947c23">
+      <score-instrument id="I52831b36c917e9ddc3f7144241508508">
         <instrument-name>Piccolo</instrument-name>
         <instrument-abbreviation>Picc</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I85175fa8c4ae78a9160133b037947c23">
+      <midi-instrument id="I52831b36c917e9ddc3f7144241508508">
         <midi-channel>1</midi-channel>
         <midi-program>73</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P3bd97e1d45226d71609d5bb7f23e7cac">
+  <part id="P44ea3fc502e69d0adb9339f440492194">
     
     <measure implicit="no" number="1">
       <attributes>

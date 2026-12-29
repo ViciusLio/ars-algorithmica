@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P62d9cb4cc3f139e7a8fa1153467e9296">
+    <score-part id="Pc73baac132e9fb2df87d45559c782422">
       <part-name>Grancassa</part-name>
       <part-abbreviation>Gr. c.</part-abbreviation>
-      <score-instrument id="I48a9fe35a580783a9e6292534bc67732">
+      <score-instrument id="Id57aaaa320f51a9b9a680ec9b0baf863">
         <instrument-name>Bass Drum</instrument-name>
         <instrument-abbreviation>B Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I48a9fe35a580783a9e6292534bc67732">
+      <midi-instrument id="Id57aaaa320f51a9b9a680ec9b0baf863">
         <midi-channel>10</midi-channel>
         <midi-unpitched>36</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P62d9cb4cc3f139e7a8fa1153467e9296">
+  <part id="Pc73baac132e9fb2df87d45559c782422">
     
     <measure implicit="no" number="1">
       <attributes>
