@@ -1,6 +1,6 @@
-# Esperimento 05: Marcia sinfonica in Mi bemolle maggiore
+# Esperimento 05: Amarena, marcia sinfonica in Mi bemolle maggiore
 
-Marcia sinfonica da concerto (4/4, ♩ = 120) per banda, nello stile di *Cuore siciliano*, *Antoniana*, *Erian*.
+*Amarena* è una marcia sinfonica da concerto (4/4, ♩ = 120) per banda, nello stile di *Cuore siciliano*, *Antoniana*, *Erian*.
 Prima stesura completa a **21 parti**, scritta come codice Python con music21.
 
 ## Forma (111 battute eseguite)

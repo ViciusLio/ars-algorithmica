@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Corno III in Si♭</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pfa6e2480493f713135563e3ad1f5a02b">
+    <score-part id="Pb38aa11805fa63a57c1841e2d0277098">
       <part-name>Corno III in Si♭</part-name>
       <part-abbreviation>Cr. III</part-abbreviation>
-      <score-instrument id="I60476bddbf58bf0e6c3653128b6cd8b7">
+      <score-instrument id="I36a76c5e2dcef6505a2884778b84e219">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I60476bddbf58bf0e6c3653128b6cd8b7">
+      <midi-instrument id="I36a76c5e2dcef6505a2884778b84e219">
         <midi-channel>1</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pfa6e2480493f713135563e3ad1f5a02b">
+  <part id="Pb38aa11805fa63a57c1841e2d0277098">
     
     <measure implicit="no" number="1">
       <attributes>

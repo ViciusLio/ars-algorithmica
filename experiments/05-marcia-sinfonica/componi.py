@@ -19,8 +19,8 @@ import prototipo_canti as P
 from prototipo_canti import ACCORDI, BATT, T, accordi_battuta, accordo_a, eventi_canto, eventi_contro, midi, risolvi
 
 CARTELLA = Path(__file__).resolve().parent
-TITOLO = 'Marcia sinfonica in Mi bemolle'
-SOTTOTITOLO = 'per banda sinfonica (21 parti)'
+TITOLO = 'Amarena'
+SOTTOTITOLO = 'marcia sinfonica in Mi bemolle per banda (21 parti)'
 AUTORE = 'ars-algorithmica · esperimento 05 (Python + music21)'
 
 # ---------------------------------------------------------------- strumenti

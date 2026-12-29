@@ -30,7 +30,7 @@ def scrivi_html(titolo: str, battute: int, sezioni, mid: Path, per_sezione, scor
     dati = [{'nome': 'Partitura generale (21 righi, lenta da disegnare)', 'gz': _gz(score), 'file': score.name}]
     dati += [{'nome': nome, 'gz': _gz(fp), 'file': 'parti/' + fp.name} for nome, fp in parti]
     html = f"""<!doctype html><html lang="it"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>{titolo} (prima stesura)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{titolo}, marcia sinfonica (prima stesura)</title>
 <style>
 body{{font:16px/1.5 system-ui,sans-serif;max-width:1000px;margin:32px auto;padding:0 16px;color:#1f1b16;background:#f7f3ec}}
 h1{{margin:0 0 4px}} section,.riq{{background:#fff;border:1px solid #e3d9ca;border-radius:10px;padding:10px 16px;margin:12px 0}}
@@ -40,7 +40,7 @@ h3{{margin:4px 0}} midi-player{{display:block;width:100%}} table{{border-collaps
 @media print{{body{{margin:0;padding:0;background:#fff;max-width:none}} body>*:not(#visore){{display:none!important}}
 #visore .riq{{border:0;padding:0;margin:0}} #scelta,.az,#msg{{display:none}}}}
 </style></head><body>
-<h1>{titolo}</h1><p>Prima stesura completa: 21 parti, 4/4, &#9833; = 120, {battute} battute eseguite (ritornelli scritti estesi).
+<h1>{titolo}</h1><p><em>Marcia sinfonica in Mi bemolle.</em> Prima stesura completa: 21 parti, 4/4, &#9833; = 120, {battute} battute eseguite (ritornelli scritti estesi).
 Ascolto con timbri General MIDI (l'euphonium e' suonato con un trombone).</p>
 <section><h3>Tutta la marcia</h3><midi-player src="data:audio/midi;base64,{_b64(mid)}" sound-font></midi-player></section>
 <div id="visore"><h2>Partitura e parti</h2><div class="riq"><div id="scelta"></div>

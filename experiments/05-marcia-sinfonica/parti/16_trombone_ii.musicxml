@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Trombone II</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pa720f474a0d9d200c65b2d7f3965210a">
+    <score-part id="Pd7f3ab365239a031882de222c4bcd2c8">
       <part-name>Trombone II</part-name>
       <part-abbreviation>Tbn. II</part-abbreviation>
-      <score-instrument id="Id6463484952e656df32cec4bc4234add">
+      <score-instrument id="I4a2ba1360b08a664f02b1b585499d582">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Id6463484952e656df32cec4bc4234add">
+      <midi-instrument id="I4a2ba1360b08a664f02b1b585499d582">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pa720f474a0d9d200c65b2d7f3965210a">
+  <part id="Pd7f3ab365239a031882de222c4bcd2c8">
     
     <measure implicit="no" number="1">
       <attributes>

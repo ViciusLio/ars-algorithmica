@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Flauto I</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pcd4269ebb6f9edf196eb3a48b7520aec">
+    <score-part id="Pcb9495c1cf09d8e6a83b0cb9f26c4a84">
       <part-name>Flauto I</part-name>
       <part-abbreviation>Fl. I</part-abbreviation>
-      <score-instrument id="Ibc2949dc275909f20db19ffddac33e4c">
+      <score-instrument id="I5e06606530d93f58123e534508dec542">
         <instrument-name>Flute</instrument-name>
         <instrument-abbreviation>Fl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ibc2949dc275909f20db19ffddac33e4c">
+      <midi-instrument id="I5e06606530d93f58123e534508dec542">
         <midi-channel>1</midi-channel>
         <midi-program>74</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pcd4269ebb6f9edf196eb3a48b7520aec">
+  <part id="Pcb9495c1cf09d8e6a83b0cb9f26c4a84">
     
     <measure implicit="no" number="1">
       <attributes>

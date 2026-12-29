@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
-  <movement-title>per banda sinfonica (21 parti)</movement-title>
+  <movement-title>marcia sinfonica in Mi bemolle per banda (21 parti)</movement-title>
   <identification>
     <creator type="composer">ars-algorithmica · esperimento 05 (Python + music21)</creator>
     <encoding>
@@ -21,261 +21,261 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P179ac59d50627bb490d701e9cde007ab">
+    <score-part id="P33f9d7a3be3e7201dbb94f2effbeb2c9">
       <part-name>Ottavino</part-name>
       <part-abbreviation>Ott.</part-abbreviation>
-      <score-instrument id="Ifb64a289b591443abd439d9185125554">
+      <score-instrument id="I2b532e9ecd31d1675c870380e8a39306">
         <instrument-name>Piccolo</instrument-name>
         <instrument-abbreviation>Picc</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ifb64a289b591443abd439d9185125554">
+      <midi-instrument id="I2b532e9ecd31d1675c870380e8a39306">
         <midi-channel>1</midi-channel>
         <midi-program>73</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pe48cefc51477f20faebda1411d77a340">
+    <score-part id="P7cd2ed4c09204b644b2cb476c4697d8a">
       <part-name>Flauto I</part-name>
       <part-abbreviation>Fl. I</part-abbreviation>
-      <score-instrument id="I82144dde8a8d807221469d366d0ba79b">
+      <score-instrument id="I7242605a9be6d14c63e82259cd5490a3">
         <instrument-name>Flute</instrument-name>
         <instrument-abbreviation>Fl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I82144dde8a8d807221469d366d0ba79b">
+      <midi-instrument id="I7242605a9be6d14c63e82259cd5490a3">
         <midi-channel>2</midi-channel>
         <midi-program>74</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P100b3e0ea20c20facefab2ffc2cc97ee">
+    <score-part id="P143a9e2bb14da2129674da0dc14003f4">
       <part-name>Oboe</part-name>
       <part-abbreviation>Ob.</part-abbreviation>
-      <score-instrument id="I0967102a84003bef810bd0ed65907d63">
+      <score-instrument id="I1b4f6f61439fcae3de3e060a57e63da8">
         <instrument-name>Oboe</instrument-name>
         <instrument-abbreviation>Ob</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I0967102a84003bef810bd0ed65907d63">
+      <midi-instrument id="I1b4f6f61439fcae3de3e060a57e63da8">
         <midi-channel>3</midi-channel>
         <midi-program>69</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P389ce4862be4584c75d8f9ad2bf8f98d">
+    <score-part id="P0f21bc25e3b133dbf09053f66b22c785">
       <part-name>Clarinetto I in Si♭</part-name>
       <part-abbreviation>Cl. I</part-abbreviation>
-      <score-instrument id="Id455ec76c0a4585e353f99e0c8622562">
+      <score-instrument id="Iaac6d9b44c9bbf96704337942a8aeeb4">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Id455ec76c0a4585e353f99e0c8622562">
+      <midi-instrument id="Iaac6d9b44c9bbf96704337942a8aeeb4">
         <midi-channel>4</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P535598e0d020d35fd987cd03401b666f">
+    <score-part id="Pdd0fe40dfbf61b7cef5e431b3a93c755">
       <part-name>Clarinetto II in Si♭</part-name>
       <part-abbreviation>Cl. II</part-abbreviation>
-      <score-instrument id="I7d55c836dac2f9712c156cdd750ade9a">
+      <score-instrument id="I8d040e6206d4724d28890973f6fcf0cc">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I7d55c836dac2f9712c156cdd750ade9a">
+      <midi-instrument id="I8d040e6206d4724d28890973f6fcf0cc">
         <midi-channel>5</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pfb6059f73b15685b5a006dd3db877036">
+    <score-part id="Pff92e9ea10e68cbc79311e65452f060c">
       <part-name>Clarinetto III in Si♭</part-name>
       <part-abbreviation>Cl. III</part-abbreviation>
-      <score-instrument id="If98543d31fe5100a621ceb24a9ab213b">
+      <score-instrument id="Ic2be137c3ffc88e53b414ff0ba685d0d">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="If98543d31fe5100a621ceb24a9ab213b">
+      <midi-instrument id="Ic2be137c3ffc88e53b414ff0ba685d0d">
         <midi-channel>6</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pfd9ef5bfee311228d96229f6d21b395f">
+    <score-part id="P07ec5cb754b32e5e80a5b0cc2ac8e4d9">
       <part-name>Sax contralto in Mi♭</part-name>
       <part-abbreviation>Sax A.</part-abbreviation>
-      <score-instrument id="I6680642ef1485840aefd52a6e606a530">
+      <score-instrument id="Ia8a86bdbc178afa9aed410f14ffa1d6a">
         <instrument-name>Alto Saxophone</instrument-name>
         <instrument-abbreviation>A Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I6680642ef1485840aefd52a6e606a530">
+      <midi-instrument id="Ia8a86bdbc178afa9aed410f14ffa1d6a">
         <midi-channel>7</midi-channel>
         <midi-program>66</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P3e0c22f1ad12a34dc8ee6cdab0380976">
+    <score-part id="Pc6837981b45e4e2eb710a4d0a639baf7">
       <part-name>Sax tenore in Si♭</part-name>
       <part-abbreviation>Sax T.</part-abbreviation>
-      <score-instrument id="Ia315cca0b209dda44d8dd1355498bd8d">
+      <score-instrument id="Ic0776a1666c7a54b9fd7b8b7c72aa514">
         <instrument-name>Tenor Saxophone</instrument-name>
         <instrument-abbreviation>T Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ia315cca0b209dda44d8dd1355498bd8d">
+      <midi-instrument id="Ic0776a1666c7a54b9fd7b8b7c72aa514">
         <midi-channel>8</midi-channel>
         <midi-program>67</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Ped62b6883acbd03ec3b4474a2fcf1350">
+    <score-part id="P19a010582762adf0c06aec2b43e4dca2">
       <part-name>Sax baritono in Mi♭</part-name>
       <part-abbreviation>Sax Bar.</part-abbreviation>
-      <score-instrument id="I9d46bb52fb9284d1542625ebb9fffb53">
+      <score-instrument id="I47795389de64b141e6c6c06ea6493344">
         <instrument-name>Baritone Saxophone</instrument-name>
         <instrument-abbreviation>Bar Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I9d46bb52fb9284d1542625ebb9fffb53">
+      <midi-instrument id="I47795389de64b141e6c6c06ea6493344">
         <midi-channel>9</midi-channel>
         <midi-program>68</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P29f0b1ba6260d9fe451924a70234b637">
+    <score-part id="P8dc11af298ad595e98fb8cd0fdd2b7d9">
       <part-name>Tromba in Si♭</part-name>
       <part-abbreviation>Tr.</part-abbreviation>
-      <score-instrument id="I314022de3283e544262ee23805e968b5">
+      <score-instrument id="I24a43134e4a66bd172472a09957da509">
         <instrument-name>Trumpet</instrument-name>
         <instrument-abbreviation>Tpt</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I314022de3283e544262ee23805e968b5">
+      <midi-instrument id="I24a43134e4a66bd172472a09957da509">
         <midi-channel>11</midi-channel>
         <midi-program>57</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pbfb9cb607368fb6ddf518b863150b4c1">
+    <score-part id="P2b2038668ee3349e585c914b0616a03a">
       <part-name>Corno I in Fa</part-name>
       <part-abbreviation>Cr. I</part-abbreviation>
-      <score-instrument id="Ie83d2af46150e8ed91c95f65e3349308">
+      <score-instrument id="I85cb61d2a5e77b91213a292a5dcf8146">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ie83d2af46150e8ed91c95f65e3349308">
+      <midi-instrument id="I85cb61d2a5e77b91213a292a5dcf8146">
         <midi-channel>12</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P1b19634b60aed6402ad22fe8fcfc4bd7">
+    <score-part id="P366b8f9cbb1defc8d3291721f162c236">
       <part-name>Corno II in Fa</part-name>
       <part-abbreviation>Cr. II</part-abbreviation>
-      <score-instrument id="I9dfaf2f22118b9541c5c528bcd2f1b0c">
+      <score-instrument id="I5098a1245f5b6de369dce55aaf5a0eb8">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I9dfaf2f22118b9541c5c528bcd2f1b0c">
+      <midi-instrument id="I5098a1245f5b6de369dce55aaf5a0eb8">
         <midi-channel>13</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P4abd3ef943401b004323d049b31fd210">
+    <score-part id="P2d2d2deebb9da83ace79a2cc30bb18f7">
       <part-name>Corno III in Si♭</part-name>
       <part-abbreviation>Cr. III</part-abbreviation>
-      <score-instrument id="Ie5e9d65c839eff692ef11736b0f611d1">
+      <score-instrument id="Ief14ed655acbc8b2d5575534c24ed3e5">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ie5e9d65c839eff692ef11736b0f611d1">
+      <midi-instrument id="Ief14ed655acbc8b2d5575534c24ed3e5">
         <midi-channel>14</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P50947387332a19928886d2cc9ed3b708">
+    <score-part id="Pafa6430431f311e701baf35456fcfd7b">
       <part-name>Corno IV in Si♭</part-name>
       <part-abbreviation>Cr. IV</part-abbreviation>
-      <score-instrument id="I2180d3ce0c58366c3a4b408275eaf77c">
+      <score-instrument id="I60d5a268044b71b076337825f0707b04">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I2180d3ce0c58366c3a4b408275eaf77c">
+      <midi-instrument id="I60d5a268044b71b076337825f0707b04">
         <midi-channel>15</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P109b3f669f3aaf718c63e7bf008cd6a9">
+    <score-part id="P5ba1d91c32146eceddc1c38f8154b69f">
       <part-name>Trombone I</part-name>
       <part-abbreviation>Tbn. I</part-abbreviation>
-      <score-instrument id="Id1976ff4f69661cef16b026550dade98">
+      <score-instrument id="Iab053981156ba9d7149a84de4ab8ef31">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Id1976ff4f69661cef16b026550dade98">
+      <midi-instrument id="Iab053981156ba9d7149a84de4ab8ef31">
         <midi-channel>16</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P5169aaca3c7047445c97a4729d0efd35">
+    <score-part id="Pd08259f0091f2bd2c8034b8fbc99018e">
       <part-name>Trombone II</part-name>
       <part-abbreviation>Tbn. II</part-abbreviation>
-      <score-instrument id="I0301ee90788181020e055f5eb5e79ab4">
+      <score-instrument id="I0fcfbc65b268fc35d66fe803302c0dd0">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I0301ee90788181020e055f5eb5e79ab4">
+      <midi-instrument id="I0fcfbc65b268fc35d66fe803302c0dd0">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P55ee1091fa7311cac6c11f78f34518c8">
+    <score-part id="P8b04ed526ae20f31eeec89696c581a57">
       <part-name>Euphonium</part-name>
       <part-abbreviation>Euph.</part-abbreviation>
-      <score-instrument id="If3efa49eb7b47da7d771e8de132aeed8">
+      <score-instrument id="I446e62edcfeae236c99518df7fc6fc8d">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="If3efa49eb7b47da7d771e8de132aeed8">
+      <midi-instrument id="I446e62edcfeae236c99518df7fc6fc8d">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pd294bbbe35451ba05d810c5b594b94b1">
+    <score-part id="Pbf0cc5e55880cc9cfb059c627bf80bde">
       <part-name>Tuba</part-name>
       <part-abbreviation>Tuba</part-abbreviation>
-      <score-instrument id="Ie93fd821a6cc84786af94fdafddff852">
+      <score-instrument id="I207791ee3a5d71ef3c96dd3f4372730b">
         <instrument-name>Tuba</instrument-name>
         <instrument-abbreviation>Tba</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ie93fd821a6cc84786af94fdafddff852">
+      <midi-instrument id="I207791ee3a5d71ef3c96dd3f4372730b">
         <midi-channel>1</midi-channel>
         <midi-program>59</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P552ba445e74471306fcfee58f5461c78">
+    <score-part id="Pdf691fccdbbb80a01a868b685b287847">
       <part-name>Tamburo</part-name>
       <part-abbreviation>Tamb.</part-abbreviation>
-      <score-instrument id="I8beeef27522fe9468758eaed36370b61">
+      <score-instrument id="I2ff0e0b2bd10170ad0e655f02bc1be77">
         <instrument-name>Snare Drum</instrument-name>
         <instrument-abbreviation>Sn Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I8beeef27522fe9468758eaed36370b61">
+      <midi-instrument id="I2ff0e0b2bd10170ad0e655f02bc1be77">
         <midi-channel>10</midi-channel>
         <midi-unpitched>39</midi-unpitched>
       </midi-instrument>
     </score-part>
-    <score-part id="P878917b54aba89695af587875b9ba99b">
+    <score-part id="P51781f19da5e678e8a8b4b1792d5a030">
       <part-name>Grancassa</part-name>
       <part-abbreviation>Gr. c.</part-abbreviation>
-      <score-instrument id="Ifae32e067e6fbfa21678c64d9b36db69">
+      <score-instrument id="I0a61d8b6a71b77a748cecc219f82dbea">
         <instrument-name>Bass Drum</instrument-name>
         <instrument-abbreviation>B Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ifae32e067e6fbfa21678c64d9b36db69">
+      <midi-instrument id="I0a61d8b6a71b77a748cecc219f82dbea">
         <midi-channel>10</midi-channel>
         <midi-unpitched>36</midi-unpitched>
       </midi-instrument>
     </score-part>
-    <score-part id="P0121ed67fc764e96c46da2633b3deb13">
+    <score-part id="P16d1f556448cd10f55fec69dd7aeb7ab">
       <part-name>Piatti</part-name>
       <part-abbreviation>Piatti</part-abbreviation>
-      <score-instrument id="If63f064a091ffa0c772af63cb8ce85f6">
+      <score-instrument id="I9b021e77712c9d66cf9c46a0f0c8371b">
         <instrument-name>Crash Cymbals</instrument-name>
         <instrument-abbreviation>Cym</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="If63f064a091ffa0c772af63cb8ce85f6">
+      <midi-instrument id="I9b021e77712c9d66cf9c46a0f0c8371b">
         <midi-channel>10</midi-channel>
         <midi-unpitched>50</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P179ac59d50627bb490d701e9cde007ab">
+  <part id="P33f9d7a3be3e7201dbb94f2effbeb2c9">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -4548,7 +4548,7 @@
     </measure>
   </part>
   
-  <part id="Pe48cefc51477f20faebda1411d77a340">
+  <part id="P7cd2ed4c09204b644b2cb476c4697d8a">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -8957,7 +8957,7 @@
     </measure>
   </part>
   
-  <part id="P100b3e0ea20c20facefab2ffc2cc97ee">
+  <part id="P143a9e2bb14da2129674da0dc14003f4">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -13850,7 +13850,7 @@
     </measure>
   </part>
   
-  <part id="P389ce4862be4584c75d8f9ad2bf8f98d">
+  <part id="P0f21bc25e3b133dbf09053f66b22c785">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -22089,7 +22089,7 @@
     </measure>
   </part>
   
-  <part id="P535598e0d020d35fd987cd03401b666f">
+  <part id="Pdd0fe40dfbf61b7cef5e431b3a93c755">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -23647,7 +23647,7 @@
     </measure>
   </part>
   
-  <part id="Pfb6059f73b15685b5a006dd3db877036">
+  <part id="Pff92e9ea10e68cbc79311e65452f060c">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -25250,7 +25250,7 @@
     </measure>
   </part>
   
-  <part id="Pfd9ef5bfee311228d96229f6d21b395f">
+  <part id="P07ec5cb754b32e5e80a5b0cc2ac8e4d9">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -31473,7 +31473,7 @@
     </measure>
   </part>
   
-  <part id="P3e0c22f1ad12a34dc8ee6cdab0380976">
+  <part id="Pc6837981b45e4e2eb710a4d0a639baf7">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -33993,7 +33993,7 @@
     </measure>
   </part>
   
-  <part id="Ped62b6883acbd03ec3b4474a2fcf1350">
+  <part id="P19a010582762adf0c06aec2b43e4dca2">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -37278,7 +37278,7 @@
     </measure>
   </part>
   
-  <part id="P29f0b1ba6260d9fe451924a70234b637">
+  <part id="P8dc11af298ad595e98fb8cd0fdd2b7d9">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -39307,7 +39307,7 @@
     </measure>
   </part>
   
-  <part id="Pbfb9cb607368fb6ddf518b863150b4c1">
+  <part id="P2b2038668ee3349e585c914b0616a03a">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -43005,7 +43005,7 @@
     </measure>
   </part>
   
-  <part id="P1b19634b60aed6402ad22fe8fcfc4bd7">
+  <part id="P366b8f9cbb1defc8d3291721f162c236">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -46818,7 +46818,7 @@
     </measure>
   </part>
   
-  <part id="P4abd3ef943401b004323d049b31fd210">
+  <part id="P2d2d2deebb9da83ace79a2cc30bb18f7">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -50574,7 +50574,7 @@
     </measure>
   </part>
   
-  <part id="P50947387332a19928886d2cc9ed3b708">
+  <part id="Pafa6430431f311e701baf35456fcfd7b">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -54289,7 +54289,7 @@
     </measure>
   </part>
   
-  <part id="P109b3f669f3aaf718c63e7bf008cd6a9">
+  <part id="P5ba1d91c32146eceddc1c38f8154b69f">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -56813,7 +56813,7 @@
     </measure>
   </part>
   
-  <part id="P5169aaca3c7047445c97a4729d0efd35">
+  <part id="Pd08259f0091f2bd2c8034b8fbc99018e">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -59340,7 +59340,7 @@
     </measure>
   </part>
   
-  <part id="P55ee1091fa7311cac6c11f78f34518c8">
+  <part id="P8b04ed526ae20f31eeec89696c581a57">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -61902,7 +61902,7 @@
     </measure>
   </part>
   
-  <part id="Pd294bbbe35451ba05d810c5b594b94b1">
+  <part id="Pbf0cc5e55880cc9cfb059c627bf80bde">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -65316,7 +65316,7 @@
     </measure>
   </part>
   
-  <part id="P552ba445e74471306fcfee58f5461c78">
+  <part id="Pdf691fccdbbb80a01a868b685b287847">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -70174,7 +70174,7 @@
     </measure>
   </part>
   
-  <part id="P878917b54aba89695af587875b9ba99b">
+  <part id="P51781f19da5e678e8a8b4b1792d5a030">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -73109,7 +73109,7 @@
     </measure>
   </part>
   
-  <part id="P0121ed67fc764e96c46da2633b3deb13">
+  <part id="P16d1f556448cd10f55fec69dd7aeb7ab">
     
     <measure implicit="no" number="1">
       <attributes>

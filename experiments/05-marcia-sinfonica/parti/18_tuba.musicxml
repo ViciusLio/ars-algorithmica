@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Tuba</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pf64346842ae0d219a79d676c493dea65">
+    <score-part id="P2c636bb5278b8db00d1e139dbf431322">
       <part-name>Tuba</part-name>
       <part-abbreviation>Tuba</part-abbreviation>
-      <score-instrument id="I4f8e59ac0feeeca29550e4907dc4409f">
+      <score-instrument id="Icafa0a32a693e3a3e109a6fa870fb18b">
         <instrument-name>Tuba</instrument-name>
         <instrument-abbreviation>Tba</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I4f8e59ac0feeeca29550e4907dc4409f">
+      <midi-instrument id="Icafa0a32a693e3a3e109a6fa870fb18b">
         <midi-channel>1</midi-channel>
         <midi-program>59</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pf64346842ae0d219a79d676c493dea65">
+  <part id="P2c636bb5278b8db00d1e139dbf431322">
     
     <measure implicit="no" number="1">
       <attributes>

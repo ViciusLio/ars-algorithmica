@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Tamburo</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pf4fe9bfbd0b63c1e06e81255d7c939a9">
+    <score-part id="P53551f2d4b89cd2d57c53d4299523ebe">
       <part-name>Tamburo</part-name>
       <part-abbreviation>Tamb.</part-abbreviation>
-      <score-instrument id="Ib24e0e878e2e094c572daa779fc1d606">
+      <score-instrument id="I6efa48a7b615150ea52f119976c808be">
         <instrument-name>Snare Drum</instrument-name>
         <instrument-abbreviation>Sn Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ib24e0e878e2e094c572daa779fc1d606">
+      <midi-instrument id="I6efa48a7b615150ea52f119976c808be">
         <midi-channel>10</midi-channel>
         <midi-unpitched>39</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pf4fe9bfbd0b63c1e06e81255d7c939a9">
+  <part id="P53551f2d4b89cd2d57c53d4299523ebe">
     
     <measure implicit="no" number="1">
       <attributes>

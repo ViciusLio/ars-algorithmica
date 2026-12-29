@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Sax baritono in Mi♭</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P24a662ee8101ca7f1ed1f370fb7542b9">
+    <score-part id="P507af2c01733bd4dedc05ffd84ec5448">
       <part-name>Sax baritono in Mi♭</part-name>
       <part-abbreviation>Sax Bar.</part-abbreviation>
-      <score-instrument id="I94959d26cfa356d08124007d0a7c9a91">
+      <score-instrument id="I54431cbf22e022a5c13a1f920ec352b3">
         <instrument-name>Baritone Saxophone</instrument-name>
         <instrument-abbreviation>Bar Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I94959d26cfa356d08124007d0a7c9a91">
+      <midi-instrument id="I54431cbf22e022a5c13a1f920ec352b3">
         <midi-channel>1</midi-channel>
         <midi-program>68</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P24a662ee8101ca7f1ed1f370fb7542b9">
+  <part id="P507af2c01733bd4dedc05ffd84ec5448">
     
     <measure implicit="no" number="1">
       <attributes>

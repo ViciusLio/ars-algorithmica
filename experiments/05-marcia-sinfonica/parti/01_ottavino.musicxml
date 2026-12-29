@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Ottavino</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P1f63296f551d7d459168dd59cb817429">
+    <score-part id="Pcb63d35c89b58dbf2c6e48a284b6225d">
       <part-name>Ottavino</part-name>
       <part-abbreviation>Ott.</part-abbreviation>
-      <score-instrument id="I79dc91931f014ab81be0c922ac3e7a8b">
+      <score-instrument id="Id4ed1f901ea8c471cafcf037e482ab2d">
         <instrument-name>Piccolo</instrument-name>
         <instrument-abbreviation>Picc</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I79dc91931f014ab81be0c922ac3e7a8b">
+      <midi-instrument id="Id4ed1f901ea8c471cafcf037e482ab2d">
         <midi-channel>1</midi-channel>
         <midi-program>73</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P1f63296f551d7d459168dd59cb817429">
+  <part id="Pcb63d35c89b58dbf2c6e48a284b6225d">
     
     <measure implicit="no" number="1">
       <attributes>

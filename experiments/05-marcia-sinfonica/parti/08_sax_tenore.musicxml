@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Sax tenore in Si♭</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P1c605d680954f1f8d552a5e8c67aeb04">
+    <score-part id="Pa383874f89ed5e28798eea7cd1442932">
       <part-name>Sax tenore in Si♭</part-name>
       <part-abbreviation>Sax T.</part-abbreviation>
-      <score-instrument id="Ie63e550f7ce26f191c2590360998b46c">
+      <score-instrument id="If3e74f5fc440e70f9b6a7caf39c511e8">
         <instrument-name>Tenor Saxophone</instrument-name>
         <instrument-abbreviation>T Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ie63e550f7ce26f191c2590360998b46c">
+      <midi-instrument id="If3e74f5fc440e70f9b6a7caf39c511e8">
         <midi-channel>1</midi-channel>
         <midi-program>67</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P1c605d680954f1f8d552a5e8c67aeb04">
+  <part id="Pa383874f89ed5e28798eea7cd1442932">
     
     <measure implicit="no" number="1">
       <attributes>

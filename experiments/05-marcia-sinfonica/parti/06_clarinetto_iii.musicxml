@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Clarinetto III in Si♭</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P0179b8ac2a93e1a4d463f45e0738a233">
+    <score-part id="Pdfc7c8d87b5d88ca5b24bf3f0920ba24">
       <part-name>Clarinetto III in Si♭</part-name>
       <part-abbreviation>Cl. III</part-abbreviation>
-      <score-instrument id="I6017a0b2f25ac7e5206181154e5475ad">
+      <score-instrument id="I67208af12d3c30f7ec32166184d43080">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I6017a0b2f25ac7e5206181154e5475ad">
+      <midi-instrument id="I67208af12d3c30f7ec32166184d43080">
         <midi-channel>1</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P0179b8ac2a93e1a4d463f45e0738a233">
+  <part id="Pdfc7c8d87b5d88ca5b24bf3f0920ba24">
     
     <measure implicit="no" number="1">
       <attributes>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Euphonium</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pe67bfb455497f70cecd85ca28ca3b42e">
+    <score-part id="P875c986c1d5ae247c830bb4b52e9a8a1">
       <part-name>Euphonium</part-name>
       <part-abbreviation>Euph.</part-abbreviation>
-      <score-instrument id="I1f9faeb149bed71ab84e2b475ff8655b">
+      <score-instrument id="I6180b1819233e2ebab38da04ef7f0a66">
         <instrument-name>Trombone</instrument-name>
         <instrument-abbreviation>Trb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I1f9faeb149bed71ab84e2b475ff8655b">
+      <midi-instrument id="I6180b1819233e2ebab38da04ef7f0a66">
         <midi-channel>1</midi-channel>
         <midi-program>58</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pe67bfb455497f70cecd85ca28ca3b42e">
+  <part id="P875c986c1d5ae247c830bb4b52e9a8a1">
     
     <measure implicit="no" number="1">
       <attributes>

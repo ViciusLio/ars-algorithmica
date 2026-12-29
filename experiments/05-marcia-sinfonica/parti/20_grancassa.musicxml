@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <score-partwise version="4.0">
   <work>
-    <work-title>Marcia sinfonica in Mi bemolle</work-title>
+    <work-title>Amarena</work-title>
   </work>
   <movement-title>Grancassa</movement-title>
   <identification>
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pe5dd44b95d237e2077109203f8c3ad8c">
+    <score-part id="Pef40e0b35d9b373a2d78066f69fb18ad">
       <part-name>Grancassa</part-name>
       <part-abbreviation>Gr. c.</part-abbreviation>
-      <score-instrument id="I17f6762688d11d82008c0503401a5e50">
+      <score-instrument id="Ibd064c609a26f522436adf88a5314420">
         <instrument-name>Bass Drum</instrument-name>
         <instrument-abbreviation>B Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I17f6762688d11d82008c0503401a5e50">
+      <midi-instrument id="Ibd064c609a26f522436adf88a5314420">
         <midi-channel>10</midi-channel>
         <midi-unpitched>36</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pe5dd44b95d237e2077109203f8c3ad8c">
+  <part id="Pef40e0b35d9b373a2d78066f69fb18ad">
     
     <measure implicit="no" number="1">
       <attributes>
