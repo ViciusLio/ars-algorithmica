@@ -3,11 +3,11 @@
   <work>
     <work-title>Marcia sinfonica in Mi bemolle</work-title>
   </work>
-  <movement-title>Marcia sinfonica in Mi bemolle</movement-title>
+  <movement-title>Tromba in Si♭</movement-title>
   <identification>
     <creator type="composer">ars-algorithmica · esperimento 05 (Python + music21)</creator>
     <encoding>
-      <encoding-date>2026-12-28</encoding-date>
+      <encoding-date>2026-12-29</encoding-date>
       <software>music21 v.10.5.0</software>
       <supports element="beam" type="yes" />
       <supports element="stem" type="yes" />
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P769ea7dd943a4590f4a96bccc85e7538">
+    <score-part id="Pfe0766bc2ce7064f616669837a04052b">
       <part-name>Tromba in Si♭</part-name>
       <part-abbreviation>Tr.</part-abbreviation>
-      <score-instrument id="Ic3350e440981137b11108848d18a9eef">
+      <score-instrument id="I095f794b1a3dbb1e61cd2f2288c32989">
         <instrument-name>Trumpet</instrument-name>
         <instrument-abbreviation>Tpt</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ic3350e440981137b11108848d18a9eef">
+      <midi-instrument id="I095f794b1a3dbb1e61cd2f2288c32989">
         <midi-channel>1</midi-channel>
         <midi-program>57</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P769ea7dd943a4590f4a96bccc85e7538">
+  <part id="Pfe0766bc2ce7064f616669837a04052b">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -58,7 +58,7 @@
       </attributes>
       <direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Introduzione</rehearsal>
+          <rehearsal halign="center" valign="middle">A</rehearsal>
         </direction-type>
       </direction>
       <direction>
@@ -336,7 +336,7 @@
     <measure implicit="no" number="9">
       <attributes><measure-style><multiple-rest>21</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto I (1a volta)</rehearsal>
+          <rehearsal halign="center" valign="middle">B</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -488,7 +488,7 @@
     <measure implicit="no" number="30">
       <attributes><measure-style><multiple-rest>21</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto I (2a volta: con controcanto)</rehearsal>
+          <rehearsal halign="center" valign="middle">C</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -640,7 +640,7 @@
     <measure implicit="no" number="51">
       <attributes><measure-style><multiple-rest>8</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Intermezzo</rehearsal>
+          <rehearsal halign="center" valign="middle">D</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -701,7 +701,7 @@
     <measure implicit="no" number="59">
       <attributes><measure-style><multiple-rest>16</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto II (1a volta)</rehearsal>
+          <rehearsal halign="center" valign="middle">E</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -818,7 +818,7 @@
     <measure implicit="no" number="75">
       <attributes><measure-style><multiple-rest>16</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto II (2a volta: variato, con controcanto)</rehearsal>
+          <rehearsal halign="center" valign="middle">F</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -935,7 +935,7 @@
     <measure implicit="no" number="91">
       <direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Grandioso</rehearsal>
+          <rehearsal halign="center" valign="middle">G</rehearsal>
         </direction-type>
       </direction>
       <direction>

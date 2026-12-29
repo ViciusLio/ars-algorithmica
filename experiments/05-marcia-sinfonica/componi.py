@@ -238,6 +238,7 @@ class Sezione:
     def __init__(self, nome: str, dinamica: str, arm: list[str], sharp: set[int] = frozenset()):
         self.nome, self.dinamica, self.arm, self.sharp = nome, dinamica, arm, set(sharp)
         self.n = len(arm)
+        self.lettera = ''
         self.parti: dict[str, list[Ev]] = {k: [] for k in CHIAVI}
         self.canto: list = []        # eventi (t, p, d) del canto e del controcanto, per la verifica
         self.contro: list = []
@@ -388,7 +389,7 @@ def costruisci_sezioni() -> list[Sezione]:
     col_ii1 = {'Ob': (set(range(1, 9)), 0), 'Ott': (set(range(9, 17)), 12), 'Fl': (set(range(9, 17)), 0)}
     col_ii2 = {'Ob': (set(range(1, 17)), 0), 'Ott': (set(range(9, 17)), 12), 'Fl': (set(range(1, 17)), 0)}
     col_g = {'Fl': (set(range(1, 22)), 0), 'Ott': (set(range(1, 22)), 12), 'Ob': (set(range(1, 22)), 0)}
-    return [
+    sezioni = [
         sez_intro(),
         sez_canto('Canto I (1a volta)', 'mf', arm_prima_i, prima_i, contro_risp, col_i, 82, 'c1a'),
         sez_canto('Canto I (2a volta: con controcanto)', 'f', P.ARM_I, canto_i, contro_i, col_i, 92, 'c1b'),
@@ -397,6 +398,9 @@ def costruisci_sezioni() -> list[Sezione]:
         sez_canto('Canto II (2a volta: variato, con controcanto)', 'f', P.ARM_II, canto_ii_var, contro_ii, col_ii2, 94, 'c2b'),
         sez_canto('Grandioso', 'ff', P.ARM_G, canto_g, contro_g, col_g, 104, 'gran', tr=tr, sharp=set(range(9, 16))),
     ]
+    for lettera, sez in zip('ABCDEFG', sezioni):
+        sez.lettera = lettera
+    return sezioni
 
 
 # ---------------------------------------------------------------- partitura music21
@@ -457,7 +461,7 @@ def costruisci_parte(chiave: str, sezioni: list[Sezione], concerto: bool, prima:
                                                      referent=m21.duration.Duration(1.0)))
         if (b + 1) in inizi:
             s = inizi[b + 1]
-            misura.insert(0, m21.expressions.RehearsalMark(s.nome))
+            misura.insert(0, m21.expressions.RehearsalMark(s.lettera))
             if any(s.parti[chiave]):
                 misura.insert(0, m21.dynamics.Dynamic(s.dinamica))
         pos = b * BATT
@@ -503,13 +507,16 @@ def parti_numero(chiave: str) -> str:
 
 
 # ---------------------------------------------------------------- pause multiple nelle parti
-def condensa_pause(fp: Path) -> int:
+def condensa_pause(fp: Path, sottotitolo: str = '', pause: bool = True) -> int:
     """Nelle parti staccate raggruppa le battute di sola pausa (segno di pausa multipla, come in una parte da leggio).
     Una battuta con indicazioni (lettera di prova, dinamica) interrompe il gruppo."""
     import xml.etree.ElementTree as ET
     albero = ET.parse(fp)
     gruppi = 0
-    for parte in albero.getroot().findall('part'):
+    mv = albero.getroot().find('movement-title')
+    if mv is not None:
+        mv.text = sottotitolo      # il titolo dell'opera una sola volta; sotto, il nome della parte
+    for parte in albero.getroot().findall('part') if pause else []:
         ms = parte.findall('measure')
         vuota = [bool(m.findall('note')) and all(n.find('rest') is not None for n in m.findall('note')) for m in ms]
         i = 0
@@ -542,6 +549,7 @@ def main() -> None:
     conc.write('midi', fp=mid)
     scrit = costruisci_partitura(sezioni, concerto=False)
     scrit.write('musicxml', fp=CARTELLA / 'marcia_sinfonica.musicxml')
+    condensa_pause(CARTELLA / 'marcia_sinfonica.musicxml', SOTTOTITOLO, pause=False)
     (CARTELLA / 'parti').mkdir(exist_ok=True)
     elenco_parti = []
     for chiave in CHIAVI:
@@ -552,7 +560,7 @@ def main() -> None:
         sc.insert(0, costruisci_parte(chiave, sezioni, concerto=False, prima=True))
         fp_parte = CARTELLA / 'parti' / f'{parti_numero(chiave)}.musicxml'
         sc.write('musicxml', fp=fp_parte)
-        condensa_pause(fp_parte)
+        condensa_pause(fp_parte, STRUMENTI[chiave][0])
         elenco_parti.append((STRUMENTI[chiave][0], fp_parte))
     per = []
     (CARTELLA / 'parti' / 'sezioni').mkdir(exist_ok=True)

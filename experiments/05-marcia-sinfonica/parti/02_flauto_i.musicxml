@@ -3,11 +3,11 @@
   <work>
     <work-title>Marcia sinfonica in Mi bemolle</work-title>
   </work>
-  <movement-title>Marcia sinfonica in Mi bemolle</movement-title>
+  <movement-title>Flauto I</movement-title>
   <identification>
     <creator type="composer">ars-algorithmica · esperimento 05 (Python + music21)</creator>
     <encoding>
-      <encoding-date>2026-12-28</encoding-date>
+      <encoding-date>2026-12-29</encoding-date>
       <software>music21 v.10.5.0</software>
       <supports element="beam" type="yes" />
       <supports element="stem" type="yes" />
@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P4fa29a041a8f9922cd0d5c289c48ca76">
+    <score-part id="Pcd4269ebb6f9edf196eb3a48b7520aec">
       <part-name>Flauto I</part-name>
       <part-abbreviation>Fl. I</part-abbreviation>
-      <score-instrument id="I737b5f7ad6f4ded548ec5255ea85e6e2">
+      <score-instrument id="Ibc2949dc275909f20db19ffddac33e4c">
         <instrument-name>Flute</instrument-name>
         <instrument-abbreviation>Fl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I737b5f7ad6f4ded548ec5255ea85e6e2">
+      <midi-instrument id="Ibc2949dc275909f20db19ffddac33e4c">
         <midi-channel>1</midi-channel>
         <midi-program>74</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P4fa29a041a8f9922cd0d5c289c48ca76">
+  <part id="Pcd4269ebb6f9edf196eb3a48b7520aec">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -54,7 +54,7 @@
       </attributes>
       <direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Introduzione</rehearsal>
+          <rehearsal halign="center" valign="middle">A</rehearsal>
         </direction-type>
       </direction>
       <direction>
@@ -336,7 +336,7 @@
     <measure implicit="no" number="9">
       <attributes><measure-style><multiple-rest>21</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto I (1a volta)</rehearsal>
+          <rehearsal halign="center" valign="middle">B</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -488,7 +488,7 @@
     <measure implicit="no" number="30">
       <attributes><measure-style><multiple-rest>21</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto I (2a volta: con controcanto)</rehearsal>
+          <rehearsal halign="center" valign="middle">C</rehearsal>
         </direction-type>
       </direction>
       <note>
@@ -640,7 +640,7 @@
     <measure implicit="no" number="51">
       <direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Intermezzo</rehearsal>
+          <rehearsal halign="center" valign="middle">D</rehearsal>
         </direction-type>
       </direction>
       <direction>
@@ -914,7 +914,7 @@
     <measure implicit="no" number="59">
       <attributes><measure-style><multiple-rest>8</multiple-rest></measure-style></attributes><direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto II (1a volta)</rehearsal>
+          <rehearsal halign="center" valign="middle">E</rehearsal>
         </direction-type>
       </direction>
       <direction>
@@ -1422,7 +1422,7 @@
     <measure implicit="no" number="75">
       <direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Canto II (2a volta: variato, con controcanto)</rehearsal>
+          <rehearsal halign="center" valign="middle">F</rehearsal>
         </direction-type>
       </direction>
       <direction>
@@ -3403,7 +3403,7 @@
     <measure implicit="no" number="91">
       <direction>
         <direction-type>
-          <rehearsal halign="center" valign="middle">Grandioso</rehearsal>
+          <rehearsal halign="center" valign="middle">G</rehearsal>
         </direction-type>
       </direction>
       <direction>

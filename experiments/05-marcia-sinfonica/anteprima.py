@@ -23,7 +23,7 @@ def scrivi_html(titolo: str, battute: int, sezioni, mid: Path, per_sezione, scor
                 uscita: Path) -> Path:
     righe, bar = [], 1
     for s in sezioni:
-        righe.append(f'<tr><td>{bar}-{bar + s.n - 1}</td><td>{s.nome}</td><td>{s.dinamica}</td></tr>')
+        righe.append(f'<tr><td><b>{s.lettera}</b></td><td>{bar}-{bar + s.n - 1}</td><td>{s.nome}</td><td>{s.dinamica}</td></tr>')
         bar += s.n
     blocchi = ''.join(f'<section><h3>{s.nome}</h3><midi-player src="data:audio/midi;base64,{_b64(fp)}" sound-font>'
                       f'</midi-player></section>' for s, fp in per_sezione)
