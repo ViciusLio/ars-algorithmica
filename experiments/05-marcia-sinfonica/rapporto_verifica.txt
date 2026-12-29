@@ -1,0 +1,32 @@
+Numero di parti (atteso 21): 0 difetti
+Battute complete (111 per parte, 4 tempi esatti): 0 difetti
+Rilettura MusicXML = note generate (suono reale): 0 difetti
+Estensioni reali degli strumenti: 0 difetti
+Note nel MIDI (attese 5372): 0 difetti
+Canto e controcanto (contrappunto invertibile, nessuna quinta parallela): 0 difetti
+Armonia = suoni dell'accordo in carica: 0 difetti
+URTI (seconda minore / settima maggiore) tra melodia e armonia sui tempi forti: 22 (da ascoltare)
+   Canto I (1a volta) batt. 3 tempo 3: G5 contro Cl3 Ab3
+   Canto I (1a volta) batt. 3 tempo 3: G5 contro Tb2 Ab2
+   Canto I (1a volta) batt. 3 tempo 3: G5 contro SaxT Ab3
+   Canto I (1a volta) batt. 10 tempo 1: Ab5 contro Cl3 G3
+   Canto I (1a volta) batt. 10 tempo 1: Ab5 contro Tb2 G2
+   Canto I (1a volta) batt. 15 tempo 1: G5 contro Cl3 Ab3
+   Canto I (1a volta) batt. 15 tempo 1: G5 contro Tb2 Ab2
+   Canto I (2a volta: con controcanto) batt. 3 tempo 3: G5 contro Cl3 Ab3
+   Canto I (2a volta: con controcanto) batt. 10 tempo 1: Ab5 contro Cl3 G3
+   Canto I (2a volta: con controcanto) batt. 15 tempo 1: G5 contro Cl3 Ab3
+   Intermezzo batt. 7 tempo 3: D6 contro Cl2 Eb4
+   Intermezzo batt. 7 tempo 3: D6 contro Cr2 Eb4
+   Intermezzo batt. 7 tempo 3: D6 contro Eu Eb3
+   Canto II (1a volta) batt. 10 tempo 1: G5 contro Cl2 Ab4
+   Canto II (1a volta) batt. 10 tempo 1: G5 contro Tb2 Ab2
+   Canto II (1a volta) batt. 10 tempo 1: G5 contro SaxT Ab3
+   Canto II (1a volta) batt. 15 tempo 3: G5 contro Cl2 Ab4
+   Canto II (1a volta) batt. 15 tempo 3: G5 contro Tb2 Ab2
+   Canto II (2a volta: variato, con controcanto) batt. 10 tempo 1: G5 contro Cl2 Ab4
+   Canto II (2a volta: variato, con controcanto) batt. 15 tempo 3: G5 contro Cl2 Ab4
+   Grandioso batt. 3 tempo 3: G5 contro Cl3 Ab3
+   Grandioso batt. 11 tempo 3: Ab5 contro Cl2 A3
+
+Battute eseguite: 111; parti: 21; difetti automatici: 0
