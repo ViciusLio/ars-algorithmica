@@ -230,3 +230,8 @@ Le percussioni non fanno più la stessa cosa per tutta la marcia (ora tamburo, g
 - **Canti (2ª volta):** cassa con la tuba, rullante sul controtempo (tempi 2 e 4), più fitto nella variazione del canto II; piatti sui culmini.
 - **Intermezzo:** nessun ritmo, solo un rullo che cresce sotto il ponte.
 - **Grandioso:** un colpo di cassa a terra sul primo tempo e tre colpi di piatti a completare la battuta; ogni quattro battute il controtempo (piatto sul 2, cassa fuori battere, piatti sul 4); rulli in crescendo prima dei cambi di zona.
+
+### Estensioni e scrittura delle parti (rivisto dopo l'osservazione sull'euphonium)
+- Euphonium: scritto in chiave di sol in Si♭ (nono maggiore sopra, come nelle bande), non in chiave di basso a suono reale; canta il controcanto un'ottava sotto (zona comoda). Trombone I in chiave di tenore, trombone II in chiave di basso e sempre in armonia.
+- Corni: voci raccolte più in alto (la più grave da Sol3) per non scendere sotto il rigo; trasposizione dichiarata nel file per ogni parte e controllata contro quella usata per scrivere.
+- `verifica.py` ora conta i tagli addizionali per parte (difetto da 5 nei legni acuti, da 3 negli altri), controlla la trasposizione dichiarata e segnala le note fuori zona comoda. La tabella della zona comoda è una mia tabella di riferimento da confrontare con i trattati.

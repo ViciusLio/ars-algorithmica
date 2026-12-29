@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P11baf9268062bc38c8ae43f405828ca4">
+    <score-part id="P719eb927ffd5a2bcf3db92fe709e563e">
       <part-name>Clarinetto II in Si♭</part-name>
       <part-abbreviation>Cl. II</part-abbreviation>
-      <score-instrument id="I68311520ebdbdc835465cd011f73f9df">
+      <score-instrument id="I02beb913201319c684d73b1387690d3c">
         <instrument-name>Clarinet</instrument-name>
         <instrument-abbreviation>Cl</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I68311520ebdbdc835465cd011f73f9df">
+      <midi-instrument id="I02beb913201319c684d73b1387690d3c">
         <midi-channel>1</midi-channel>
         <midi-program>72</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P11baf9268062bc38c8ae43f405828ca4">
+  <part id="P719eb927ffd5a2bcf3db92fe709e563e">
     
     <measure implicit="no" number="1">
       <attributes>

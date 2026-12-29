@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pa857b9b96724f62466b6856682710a04">
+    <score-part id="P97671b21c2354cb294a3a8cd5fc8cbff">
       <part-name>Sax contralto in Mi♭</part-name>
       <part-abbreviation>Sax A.</part-abbreviation>
-      <score-instrument id="I4e38cae400ae25dd3579c9b567ac0ee3">
+      <score-instrument id="I471376de37b4ade942d94b19d846a109">
         <instrument-name>Alto Saxophone</instrument-name>
         <instrument-abbreviation>A Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I4e38cae400ae25dd3579c9b567ac0ee3">
+      <midi-instrument id="I471376de37b4ade942d94b19d846a109">
         <midi-channel>1</midi-channel>
         <midi-program>66</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pa857b9b96724f62466b6856682710a04">
+  <part id="P97671b21c2354cb294a3a8cd5fc8cbff">
     
     <measure implicit="no" number="1">
       <attributes>

@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pbeccd0b8878f9c49e94959ee701a09d0">
+    <score-part id="P20ba1a9dcf9be8dc84f417fbdfad5eaa">
       <part-name>Corno IV in Si♭</part-name>
       <part-abbreviation>Cr. IV</part-abbreviation>
-      <score-instrument id="I8d2192da713d87396637680eb8af7e42">
+      <score-instrument id="I906bd776469a08881d22b36fa99c090e">
         <instrument-name>Horn</instrument-name>
         <instrument-abbreviation>Hn</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I8d2192da713d87396637680eb8af7e42">
+      <midi-instrument id="I906bd776469a08881d22b36fa99c090e">
         <midi-channel>1</midi-channel>
         <midi-program>61</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pbeccd0b8878f9c49e94959ee701a09d0">
+  <part id="P20ba1a9dcf9be8dc84f417fbdfad5eaa">
     
     <measure implicit="no" number="1">
       <attributes>
@@ -52,8 +52,8 @@
           <line>2</line>
         </clef>
         <transpose>
-          <diatonic>-4</diatonic>
-          <chromatic>-7</chromatic>
+          <diatonic>-1</diatonic>
+          <chromatic>-2</chromatic>
         </transpose>
       </attributes>
       <direction>
@@ -158,7 +158,8 @@
     <measure implicit="no" number="6">
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>40320</duration>
@@ -169,7 +170,8 @@
     <measure implicit="no" number="7">
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>40320</duration>
@@ -180,7 +182,8 @@
     <measure implicit="no" number="8">
       <note dynamics="97.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>40320</duration>
@@ -316,7 +319,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -330,7 +334,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -421,13 +426,13 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note>
         <rest />
@@ -458,13 +463,13 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
-          <alter>0</alter>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>natural</accidental>
+        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -474,7 +479,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -565,7 +571,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -579,7 +586,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -600,7 +608,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -614,7 +623,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -635,7 +645,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -649,7 +660,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -705,7 +717,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -719,7 +732,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -777,13 +791,12 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -793,8 +806,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -815,7 +828,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -829,7 +843,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -899,7 +914,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -920,7 +936,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -934,7 +951,8 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1075,7 +1093,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1089,7 +1108,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1180,13 +1200,13 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note>
         <rest />
@@ -1217,13 +1237,13 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
-          <alter>0</alter>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>natural</accidental>
+        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -1233,7 +1253,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1324,7 +1345,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1338,7 +1360,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1359,7 +1382,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1373,7 +1397,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1394,7 +1419,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1408,7 +1434,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1464,7 +1491,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1478,7 +1506,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1536,13 +1565,12 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -1552,8 +1580,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1574,7 +1602,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1588,7 +1617,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1658,7 +1688,8 @@
       </note>
       <note dynamics="77.78">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1733,8 +1764,8 @@
     <measure implicit="no" number="52">
       <note dynamics="40.00">
         <pitch>
-          <step>G</step>
-          <octave>3</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -1744,20 +1775,21 @@
     <measure implicit="no" number="53">
       <note dynamics="40.00">
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>3</octave>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
-        <accidental>flat</accidental>
+        <accidental>sharp</accidental>
       </note>
     </measure>
     
     <measure implicit="no" number="54">
       <note dynamics="40.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>40320</duration>
@@ -1779,8 +1811,8 @@
     <measure implicit="no" number="56">
       <note dynamics="40.00">
         <pitch>
-          <step>G</step>
-          <octave>3</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>40320</duration>
         <type>whole</type>
@@ -1801,7 +1833,7 @@
     <measure implicit="no" number="58">
       <note dynamics="40.00">
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>40320</duration>
@@ -1865,7 +1897,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1879,7 +1912,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1900,7 +1934,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -1914,7 +1949,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2040,7 +2076,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2054,7 +2091,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2184,7 +2222,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2198,7 +2237,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2291,7 +2331,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2305,7 +2346,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2326,7 +2368,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2340,7 +2383,8 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2361,7 +2405,7 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2375,7 +2419,7 @@
       </note>
       <note dynamics="68.89">
         <pitch>
-          <step>G</step>
+          <step>A</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2444,7 +2488,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2458,7 +2503,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2479,7 +2525,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2493,7 +2540,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2619,7 +2667,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2633,7 +2682,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2763,7 +2813,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2777,7 +2828,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2870,7 +2922,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2884,7 +2937,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2905,7 +2959,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -2919,7 +2974,8 @@
       </note>
       <note dynamics="80.00">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3095,7 +3151,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3109,7 +3166,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3200,13 +3258,13 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
+          <step>B</step>
+          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>flat</accidental>
+        <accidental>natural</accidental>
       </note>
       <note>
         <rest />
@@ -3216,8 +3274,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
+          <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3238,13 +3295,13 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
+          <step>B</step>
+          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>flat</accidental>
+        <accidental>natural</accidental>
       </note>
       <note>
         <rest />
@@ -3254,8 +3311,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
+          <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3276,7 +3332,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3292,7 +3348,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3314,7 +3370,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3330,7 +3386,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3352,13 +3408,13 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note>
         <rest />
@@ -3368,8 +3424,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
-          <alter>1</alter>
+          <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3390,13 +3445,13 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
+          <step>B</step>
+          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
       </note>
       <note>
         <rest />
@@ -3406,8 +3461,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
+          <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3428,7 +3482,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3444,7 +3498,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3466,7 +3520,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3482,7 +3536,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3504,7 +3558,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3520,7 +3574,7 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
@@ -3542,7 +3596,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3556,7 +3611,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3649,7 +3705,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3663,7 +3720,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
@@ -3698,7 +3756,8 @@
       </note>
       <note dynamics="91.11">
         <pitch>
-          <step>G</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>

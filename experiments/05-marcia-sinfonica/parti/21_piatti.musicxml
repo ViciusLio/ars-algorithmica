@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P4ff20e92f85bc7c123f4606f734d7da5">
+    <score-part id="Pc3b16dc605d9bb6fc5822009c0dd4cac">
       <part-name>Piatti</part-name>
       <part-abbreviation>Piatti</part-abbreviation>
-      <score-instrument id="I8b46f9ae4ff9411b9f02464bfb69eaeb">
+      <score-instrument id="I82086aaf4ae9056880ae17bd382c0784">
         <instrument-name>Crash Cymbals</instrument-name>
         <instrument-abbreviation>Cym</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I8b46f9ae4ff9411b9f02464bfb69eaeb">
+      <midi-instrument id="I82086aaf4ae9056880ae17bd382c0784">
         <midi-channel>10</midi-channel>
         <midi-unpitched>50</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P4ff20e92f85bc7c123f4606f734d7da5">
+  <part id="Pc3b16dc605d9bb6fc5822009c0dd4cac">
     
     <measure implicit="no" number="1">
       <attributes>

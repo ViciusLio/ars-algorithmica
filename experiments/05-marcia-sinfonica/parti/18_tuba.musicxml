@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P2c636bb5278b8db00d1e139dbf431322">
+    <score-part id="P20a4bec1093203c69e1d0387fe627b38">
       <part-name>Tuba</part-name>
       <part-abbreviation>Tuba</part-abbreviation>
-      <score-instrument id="Icafa0a32a693e3a3e109a6fa870fb18b">
+      <score-instrument id="I52bde00afb9c2d97d09885384c654e4c">
         <instrument-name>Tuba</instrument-name>
         <instrument-abbreviation>Tba</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Icafa0a32a693e3a3e109a6fa870fb18b">
+      <midi-instrument id="I52bde00afb9c2d97d09885384c654e4c">
         <midi-channel>1</midi-channel>
         <midi-program>59</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P2c636bb5278b8db00d1e139dbf431322">
+  <part id="P20a4bec1093203c69e1d0387fe627b38">
     
     <measure implicit="no" number="1">
       <attributes>

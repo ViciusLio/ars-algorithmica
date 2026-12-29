@@ -22,6 +22,12 @@ import prototipo_canti as P
 from componi import BATT, CARTELLA, CHIAVI, STRUMENTI, T
 
 TOT = 111
+# zona COMODA in suono reale (MIDI): mia tabella di riferimento da manuali di strumentazione, da verificare sui testi
+COMODA = {
+    'Ott': (76, 100), 'Fl': (62, 91), 'Ob': (60, 84), 'Cl1': (52, 89), 'Cl2': (50, 84), 'Cl3': (50, 80),
+    'SaxA': (49, 76), 'SaxT': (44, 71), 'SaxB': (37, 61), 'Tr': (53, 79), 'Cr1': (45, 72), 'Cr2': (45, 72),
+    'Cr3': (41, 69), 'Cr4': (38, 65), 'Tb1': (40, 70), 'Tb2': (40, 66), 'Eu': (34, 65), 'Tu': (30, 58),
+}
 
 
 def difetti_estensione(chiave: str, eventi) -> list[str]:
@@ -94,6 +100,48 @@ def main() -> int:
     segna('Rilettura MusicXML = note generate (suono reale)', b2)
     segna('Estensioni reali degli strumenti', b3)
 
+    # tessitura SCRITTA: tagli addizionali per chiave, e zona comoda dello strumento (suono reale, mia tabella di riferimento)
+    import xml.etree.ElementTree as ET
+    radice = ET.parse(CARTELLA / 'marcia_sinfonica.musicxml').getroot()
+    dichiarate = {}
+    for chiave, pe in zip(CHIAVI, radice.findall('part')):
+        tr = pe.find('measure/attributes/transpose')
+        if tr is not None:
+            dichiarate[chiave] = int(tr.findtext('chromatic', '0')) + 12 * int(tr.findtext('octave-change', '0'))
+    b_tag, b_trasp, avvisi = [], [], []
+    for chiave, parte in zip(CHIAVI, parti):
+        _, _, _, _, interv, _, chiave_mus, _ = STRUMENTI[chiave]
+        if chiave_mus == 'perc':
+            continue
+        # la trasposizione dichiarata nel file (letta dall'XML) deve essere l'inversa di quella usata per scrivere
+        att = 0 if interv in (None, 'P1') else -m21.interval.Interval(interv).semitones
+        dich = dichiarate.get(chiave, 0)
+        if dich != att:
+            b_trasp.append(f'{chiave}: trasposizione dichiarata {dich}, attesa {att}')
+        base = {'sol': 'E4', 'fa': 'G2', 'tenore': 'D3'}[chiave_mus]
+        b0 = m21.pitch.Pitch(base).diatonicNoteNum
+        conta = {}
+        for n in parte.flatten().notes:
+            d = n.pitch.diatonicNoteNum
+            tagli = (d - (b0 + 8)) // 2 if d > b0 + 8 else (b0 - d) // 2 if d < b0 else 0
+            conta[tagli] = conta.get(tagli, 0) + 1
+        tot_n = sum(conta.values())
+        soglia = 5 if chiave in ('Ott', 'Fl', 'Ob', 'Cl1', 'Cl2', 'Cl3') else 3     # i legni acuti vivono sopra il rigo
+        pesanti = sum(c for k, c in conta.items() if k >= soglia)
+        leggeri = sum(c for k, c in conta.items() if k in (1, 2))
+        if pesanti:
+            b_tag.append(f'{chiave}: {pesanti} note con {soglia} o piu\' tagli addizionali')
+        if leggeri:
+            avvisi.append(f'{chiave}: {leggeri} note su {tot_n} con 1-2 tagli addizionali')
+        lo, hi = COMODA[chiave]
+        fuori = [m for t, m, d, v_ in modello[chiave] if not lo <= m <= hi]
+        if fuori:
+            avvisi.append(f'{chiave}: {len(fuori)} note fuori dalla zona comoda {lo}-{hi} (suono reale {min(fuori)}-{max(fuori)})')
+    segna('Trasposizione dichiarata nel MusicXML = quella usata', b_trasp)
+    segna('Tagli addizionali (difetto: 5+ per i legni acuti, 3+ per gli altri)', b_tag)
+    righe.append('Avvisi di tessitura (da valutare, non difetti):')
+    righe.extend('   ' + x for x in avvisi)
+
     # MIDI
     mf = m21.midi.MidiFile()
     mf.open(str(CARTELLA / 'marcia_sinfonica.mid'))
@@ -111,10 +159,10 @@ def main() -> int:
         if s.contro:
             b4 += P.verifica(s.canto, s.contro, s.arm, s.nome)
             # i raddoppi del controcanto devono coincidere con la parte scritta
-            p = {k: [(t, m, d) for t, m, d, v in s.parti[k]] for k in ('Eu', 'Tb1', 'SaxT', 'Tb2')}
+            p = {k: [(t, m, d) for t, m, d, v in s.parti[k]] for k in ('Eu', 'Tb1', 'SaxT')}
             for t, q, d in s.contro:
                 if q is not None:
-                    for k, tr in (('Eu', 0), ('Tb1', 0), ('SaxT', 0), ('Tb2', -12)):
+                    for k, tr in (('Eu', -12), ('Tb1', 0), ('SaxT', 0)):
                         if (t, q + tr, d) not in p[k]:
                             b4.append(f'{s.nome}: {k} non raddoppia il controcanto a tick {t}')
         off += s.n * BATT

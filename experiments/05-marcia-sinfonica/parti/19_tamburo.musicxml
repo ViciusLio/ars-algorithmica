@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P53551f2d4b89cd2d57c53d4299523ebe">
+    <score-part id="P450a7e4afe93e75eb7e100c351738a32">
       <part-name>Tamburo</part-name>
       <part-abbreviation>Tamb.</part-abbreviation>
-      <score-instrument id="I6efa48a7b615150ea52f119976c808be">
+      <score-instrument id="I17ccc9afe00a3ac65211d66a4ce2457c">
         <instrument-name>Snare Drum</instrument-name>
         <instrument-abbreviation>Sn Dr</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I6efa48a7b615150ea52f119976c808be">
+      <midi-instrument id="I17ccc9afe00a3ac65211d66a4ce2457c">
         <midi-channel>10</midi-channel>
         <midi-unpitched>39</midi-unpitched>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P53551f2d4b89cd2d57c53d4299523ebe">
+  <part id="P450a7e4afe93e75eb7e100c351738a32">
     
     <measure implicit="no" number="1">
       <attributes>

@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pa383874f89ed5e28798eea7cd1442932">
+    <score-part id="Ped4bce24dd931b78ca7894be74980659">
       <part-name>Sax tenore in Si♭</part-name>
       <part-abbreviation>Sax T.</part-abbreviation>
-      <score-instrument id="If3e74f5fc440e70f9b6a7caf39c511e8">
+      <score-instrument id="I10d674e59f381ab000df454536036734">
         <instrument-name>Tenor Saxophone</instrument-name>
         <instrument-abbreviation>T Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="If3e74f5fc440e70f9b6a7caf39c511e8">
+      <midi-instrument id="I10d674e59f381ab000df454536036734">
         <midi-channel>1</midi-channel>
         <midi-program>67</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="Pa383874f89ed5e28798eea7cd1442932">
+  <part id="Ped4bce24dd931b78ca7894be74980659">
     
     <measure implicit="no" number="1">
       <attributes>

@@ -40,9 +40,9 @@ STRUMENTI = {
     'Cr2':  ('Corno II in Fa', 'Cr. II', m21.instrument.Horn, 60, 'P5', -2, 'sol', (35, 77)),
     'Cr3':  ('Corno III in Si♭', 'Cr. III', m21.instrument.Horn, 60, 'M2', -1, 'sol', (35, 77)),
     'Cr4':  ('Corno IV in Si♭', 'Cr. IV', m21.instrument.Horn, 60, 'M2', -1, 'sol', (35, 77)),
-    'Tb1':  ('Trombone I', 'Tbn. I', m21.instrument.Trombone, 57, 'P1', -3, 'fa', (40, 72)),
+    'Tb1':  ('Trombone I', 'Tbn. I', m21.instrument.Trombone, 57, 'P1', -3, 'tenore', (40, 72)),
     'Tb2':  ('Trombone II', 'Tbn. II', m21.instrument.Trombone, 57, 'P1', -3, 'fa', (40, 72)),
-    'Eu':   ('Euphonium', 'Euph.', m21.instrument.Trombone, 57, 'P1', -3, 'fa', (34, 72)),
+    'Eu':   ('Euphonium in Si♭', 'Euph.', m21.instrument.Trombone, 57, 'M9', -1, 'sol', (34, 72)),
     'Tu':   ('Tuba', 'Tuba', m21.instrument.Tuba, 58, 'P1', -3, 'fa', (28, 65)),
     'Tam':  ('Tamburo', 'Tamb.', m21.instrument.SnareDrum, None, None, None, 'perc', None),
     'Gc':   ('Grancassa', 'Gr. c.', m21.instrument.BassDrum, None, None, None, 'perc', None),
@@ -92,7 +92,7 @@ def lega(arm: list[str], voci: list[tuple[int, int]], attivo, vel: int) -> list[
 
 
 def quattro_voci(a: str) -> list[int]:
-    ps = sorted(52 + ((pc - 52) % 12) for pc in ACCORDI[a][1])
+    ps = sorted(55 + ((pc - 55) % 12) for pc in ACCORDI[a][1])
     if len(ps) == 3:
         ps.append(ps[0] + 12)
     return ps
@@ -255,17 +255,17 @@ def sez_canto(nome, dinamica, arm, canto, contro, col, vel, stile, tr=None, shar
     if tr is not None:
         p['Tr'] = tr
     battute_contro = {t // BATT for t, q, d in contro if q}
-    for k, trasp in (('Eu', 0), ('Tb1', 0), ('SaxT', 0), ('Tb2', -12)):
+    for k, trasp in (('Eu', -12), ('Tb1', 0), ('SaxT', 0)):      # l'euphonium canta il controcanto un'ottava sotto (la sua zona comoda)
         p[k] = da_canto(contro, trasp, vel - 6)
     # armonia: oboe (dove non canta), clarinetti II-III
     ob_attivo = set(range(1, n + 1)) - (col['Ob'][0] if 'Ob' in col else set())
-    a, b_, c = lega(arm, [(57, 68), (57, 68), (50, 61)], lambda v, b: v != 0 or (b + 1) in ob_attivo, vel - 24)
+    a, b_, c = lega(arm, [(57, 68), (57, 68), (53, 64)], lambda v, b: v != 0 or (b + 1) in ob_attivo, vel - 24)
     if 'Ob' not in col or ob_attivo:
         p['Ob'] = unisci(p['Ob'], a)
     p['Cl2'], p['Cl3'] = b_, c
     # dove il controcanto tace (1a volta) gli ottoni gravi e il tenore tengono l'armonia
     assenti = set(range(n)) - battute_contro
-    tb2, tb1, eu, sx = lega(arm, [(40, 51), (47, 58), (50, 61), (55, 66)], lambda v, b: b in assenti, vel - 30)
+    tb2, tb1, eu, sx = lega(arm, [(40, 51), (47, 58), (50, 61), (55, 66)], lambda v, b: v == 0 or b in assenti, vel - 30)
     p['Tb2'], p['Tb1'], p['Eu'], p['SaxT'] = (unisci(p['Tb2'], tb2), unisci(p['Tb1'], tb1), unisci(p['Eu'], eu),
                                               unisci(p['SaxT'], sx))
     p.update(controtempi(arm, vel - 22))
@@ -377,12 +377,12 @@ def costruisci_sezioni() -> list[Sezione]:
         if (b + 1) in P.SQUILLI_G:
             for t, q, d in canto_g:
                 if q is not None and t // BATT == b and (t % BATT) + d <= 24:
-                    tr.append((t, q if q <= 82 else q - 12, d, 100))
+                    tr.append((t, q if q <= 80 else q - 12, d, 100))
             for t, q, d in eventi_canto(['r:48'] * b + [P.SQUILLI_G[b + 1]]):
                 if q is not None and t >= b * BATT:
                     tr.append((t, q, d, 112))
         else:
-            tr += da_canto([e for e in canto_g if e[0] // BATT == b], 0, 100, hi=82)
+            tr += da_canto([e for e in canto_g if e[0] // BATT == b], 0, 100, hi=80)
     tr = sorted(set(tr))
 
     col_i = {'Ott': ({9, 10, 11, 12, 13, 14, 19, 20, 21}, 12), 'Ob': ({6, 7, 8, 15, 16, 17, 18}, 0)}
@@ -434,6 +434,8 @@ def costruisci_parte(chiave: str, sezioni: list[Sezione], concerto: bool, prima:
     strumento.partName, strumento.partAbbreviation = nome, abbr
     if prog is not None:
         strumento.midiProgram = prog
+    if interv not in (None, 'P1'):
+        strumento.transposition = m21.interval.Interval(interv).reverse()     # suono = scritto - intervallo
     parte.insert(0, strumento)
     inizi = {}
     eventi, off, n_tot, sharp_bars, d7 = [], 0, 0, set(), set()
@@ -454,7 +456,7 @@ def costruisci_parte(chiave: str, sezioni: list[Sezione], concerto: bool, prima:
             if chiave_mus == 'perc':
                 misura.insert(0, m21.clef.PercussionClef())
             else:
-                misura.insert(0, m21.clef.TrebleClef() if chiave_mus == 'sol' else m21.clef.BassClef())
+                misura.insert(0, {'sol': m21.clef.TrebleClef, 'fa': m21.clef.BassClef, 'tenore': m21.clef.TenorClef}[chiave_mus]())
                 misura.insert(0, m21.key.KeySignature(-3 if (concerto or ks is None) else ks))
             misura.insert(0, m21.meter.TimeSignature('4/4'))
             misura.insert(0, m21.tempo.MetronomeMark(text='Tempo di marcia', number=P.BPM,

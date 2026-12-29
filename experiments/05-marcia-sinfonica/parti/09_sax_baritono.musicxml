@@ -21,21 +21,21 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P507af2c01733bd4dedc05ffd84ec5448">
+    <score-part id="P246baba710910ff6b4a9d23968e7d18f">
       <part-name>Sax baritono in Mi♭</part-name>
       <part-abbreviation>Sax Bar.</part-abbreviation>
-      <score-instrument id="I54431cbf22e022a5c13a1f920ec352b3">
+      <score-instrument id="I80ce38c90a2a2ae94786fe8871e859f6">
         <instrument-name>Baritone Saxophone</instrument-name>
         <instrument-abbreviation>Bar Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I54431cbf22e022a5c13a1f920ec352b3">
+      <midi-instrument id="I80ce38c90a2a2ae94786fe8871e859f6">
         <midi-channel>1</midi-channel>
         <midi-program>68</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   
-  <part id="P507af2c01733bd4dedc05ffd84ec5448">
+  <part id="P246baba710910ff6b4a9d23968e7d18f">
     
     <measure implicit="no" number="1">
       <attributes>

@@ -2,10 +2,34 @@ Numero di parti (atteso 21): 0 difetti
 Battute complete (111 per parte, 4 tempi esatti): 0 difetti
 Rilettura MusicXML = note generate (suono reale): 0 difetti
 Estensioni reali degli strumenti: 0 difetti
-Note nel MIDI (attese 5372): 0 difetti
+Trasposizione dichiarata nel MusicXML = quella usata: 0 difetti
+Tagli addizionali (difetto: 5+ per i legni acuti, 3+ per gli altri): 0 difetti
+Avvisi di tessitura (da valutare, non difetti):
+   Ott: 126 note su 304 con 1-2 tagli addizionali
+   Fl: 116 note su 341 con 1-2 tagli addizionali
+   Ob: 123 note su 413 con 1-2 tagli addizionali
+   Ob: 27 note fuori dalla zona comoda 60-84 (suono reale 58-88)
+   Cl1: 246 note su 601 con 1-2 tagli addizionali
+   Cl2: 32 note su 132 con 1-2 tagli addizionali
+   Cl3: 122 note su 132 con 1-2 tagli addizionali
+   SaxA: 38 note su 513 con 1-2 tagli addizionali
+   SaxT: 81 note su 236 con 1-2 tagli addizionali
+   SaxT: 6 note fuori dalla zona comoda 44-71 (suono reale 72-72)
+   SaxB: 41 note su 214 con 1-2 tagli addizionali
+   SaxB: 5 note fuori dalla zona comoda 37-61 (suono reale 62-63)
+   Tr: 41 note su 113 con 1-2 tagli addizionali
+   Tr: 26 note fuori dalla zona comoda 53-79 (suono reale 80-84)
+   Cr3: 111 note su 208 con 1-2 tagli addizionali
+   Cr4: 208 note su 208 con 1-2 tagli addizionali
+   Tb1: 81 note su 228 con 1-2 tagli addizionali
+   Tb1: 8 note fuori dalla zona comoda 40-70 (suono reale 71-72)
+   Tb2: 6 note su 124 con 1-2 tagli addizionali
+   Eu: 7 note su 236 con 1-2 tagli addizionali
+   Tu: 53 note su 222 con 1-2 tagli addizionali
+Note nel MIDI (attese 5268): 0 difetti
 Canto e controcanto (contrappunto invertibile, nessuna quinta parallela): 0 difetti
 Armonia = suoni dell'accordo in carica: 0 difetti
-URTI (seconda minore / settima maggiore) tra melodia e armonia sui tempi forti: 22 (da ascoltare)
+URTI (seconda minore / settima maggiore) tra melodia e armonia sui tempi forti: 28 (da ascoltare)
    Canto I (1a volta) batt. 3 tempo 3: G5 contro Cl3 Ab3
    Canto I (1a volta) batt. 3 tempo 3: G5 contro Tb2 Ab2
    Canto I (1a volta) batt. 3 tempo 3: G5 contro SaxT Ab3
@@ -14,8 +38,11 @@ URTI (seconda minore / settima maggiore) tra melodia e armonia sui tempi forti: 
    Canto I (1a volta) batt. 15 tempo 1: G5 contro Cl3 Ab3
    Canto I (1a volta) batt. 15 tempo 1: G5 contro Tb2 Ab2
    Canto I (2a volta: con controcanto) batt. 3 tempo 3: G5 contro Cl3 Ab3
+   Canto I (2a volta: con controcanto) batt. 3 tempo 3: G5 contro Tb2 Ab2
    Canto I (2a volta: con controcanto) batt. 10 tempo 1: Ab5 contro Cl3 G3
+   Canto I (2a volta: con controcanto) batt. 10 tempo 1: Ab5 contro Tb2 G2
    Canto I (2a volta: con controcanto) batt. 15 tempo 1: G5 contro Cl3 Ab3
+   Canto I (2a volta: con controcanto) batt. 15 tempo 1: G5 contro Tb2 Ab2
    Intermezzo batt. 7 tempo 3: D6 contro Cl2 Eb4
    Intermezzo batt. 7 tempo 3: D6 contro Cr2 Eb4
    Intermezzo batt. 7 tempo 3: D6 contro Eu Eb3
@@ -25,8 +52,8 @@ URTI (seconda minore / settima maggiore) tra melodia e armonia sui tempi forti: 
    Canto II (1a volta) batt. 15 tempo 3: G5 contro Cl2 Ab4
    Canto II (1a volta) batt. 15 tempo 3: G5 contro Tb2 Ab2
    Canto II (2a volta: variato, con controcanto) batt. 10 tempo 1: G5 contro Cl2 Ab4
+   Canto II (2a volta: variato, con controcanto) batt. 10 tempo 1: G5 contro Tb2 Ab2
    Canto II (2a volta: variato, con controcanto) batt. 15 tempo 3: G5 contro Cl2 Ab4
-   Grandioso batt. 3 tempo 3: G5 contro Cl3 Ab3
-   Grandioso batt. 11 tempo 3: Ab5 contro Cl2 A3
+   Canto II (2a volta: variato, con controcanto) batt. 15 tempo 3: G5 contro Tb2 Ab2
 
 Battute eseguite: 111; parti: 21; difetti automatici: 0
